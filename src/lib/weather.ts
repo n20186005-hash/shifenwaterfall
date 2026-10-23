@@ -3,15 +3,15 @@
 // 在 Astro `output: 'server'` 模式下，此模組由伺服器（Cloudflare Workers）執行，
 // 並透過 Cloudflare Cache API 快取回應，避免每次頁面請求都向 Open-Meteo 索取資料。
 
-export const WEATHER_LAT = 25.0482681;
-export const WEATHER_LON = 121.7846723;
+export const WEATHER_LAT = 25.0489609;
+export const WEATHER_LON = 121.7874508;
 export const WEATHER_TZ = 'Asia/Taipei';
 export const FORECAST_DAYS = 7;
 
 /** 快取 TTL：30 分鐘，避免過度頻繁向外部天氣服務重複請求。 */
 const CACHE_TTL_SECONDS = 1800;
 /** 外部請求硬性逾時（毫秒）。 */
-const WEATHER_TIMEOUT_MS = 8000;
+const WEATHER_TIMEOUT_MS = 4500;
 const API_ENDPOINT = 'https://api.open-meteo.com/v1/forecast';
 
 export interface WeatherNow {
@@ -41,6 +41,10 @@ export interface WeatherData {
 }
 
 /** Cloudflare Cache API 的最小型別描述，避免硬相依於 workers 型別套件。 */
+export interface WeatherContext {
+  waitUntil(promise: Promise<unknown>): void;
+}
+
 export interface CacheLike {
   default?: {
     match(request: RequestInfo): Promise<Response | undefined>;
@@ -64,7 +68,8 @@ interface OpenMeteoDaily {
   weather_code: number[];
   temperature_2m_max: number[];
   temperature_2m_min: number[];
-  precipitation_probability_max: number[] | null;
+  precipitation_probability_max: number[];
+  uv_index_max: number[];
 }
 
 interface OpenMeteoResponse {
@@ -89,98 +94,25 @@ function buildRequestUrl(): string {
   return u.toString();
 }
 
-function normalize(payload: OpenMeteoResponse): WeatherData | null {
-  const c = payload.current;
-  const d = payload.daily;
-  if (!c || !d || !d.time || d.time.length === 0) return null;
-
-  const daily: WeatherDay[] = d.time.map((date, i) => ({
-    date,
-    weatherCode: d.weather_code[i] ?? 0,
-    tempMax: Math.round(d.temperature_2m_max[i] ?? 0),
-    tempMin: Math.round(d.temperature_2m_min[i] ?? 0),
-    precipProb: d.precipitation_probability_max?.[i] ?? 0,
-    uvIndex: Math.round(d.uv_index_max?.[i] ?? 0),
-  }));
-
-  return {
-    now: {
-      time: c.time,
-      temperature: Math.round(c.temperature_2m ?? 0),
-      apparentTemperature: Math.round(c.apparent_temperature ?? 0),
-      humidity: Math.round(c.relative_humidity_2m ?? 0),
-      precipitation: c.precipitation ?? 0,
-      windSpeed: Math.round(c.wind_speed_10m ?? 0),
-      weatherCode: c.weather_code ?? 0,
-      isDay: c.is_day === 1,
-    },
-    daily,
-  };
+export function normalize(raw: unknown): WeatherData {
+ const payload=raw as OpenMeteoResponse,c=payload?.current,d=payload?.daily;if(!c||!d)throw Error('Incomplete forecast');
+ const num=(v:unknown,min:number,max:number)=>{if(typeof v!=='number'||!Number.isFinite(v)||v<min||v>max)throw Error('Invalid weather value');return v};
+ const codes=new Set([0,1,2,3,45,48,51,53,55,56,57,61,63,65,66,67,71,73,75,77,80,81,82,85,86,95,96,99]);const code=(v:number)=>{if(!codes.has(v))throw Error('Invalid weather code');return v};
+ const today=new Intl.DateTimeFormat('en-CA',{timeZone:WEATHER_TZ,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+ if(typeof c.time!=='string'||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(c.time)||c.time.slice(0,10)!==today)throw Error('Invalid current date');const stamp=Date.parse(c.time+'+08:00'),age=Date.now()-stamp;if(!Number.isFinite(stamp)||age>3*3600000||age< -15*60000)throw Error('Stale forecast');
+ const keys=['time','weather_code','temperature_2m_max','temperature_2m_min','precipitation_probability_max','uv_index_max'] as const;if(keys.some(k=>!Array.isArray(d[k])||d[k].length!==FORECAST_DAYS))throw Error('Incomplete forecast days');
+ const daily=d.time.map((date,i)=>{if(typeof date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(Date.parse(date))||new Date(date).toISOString().slice(0,10)!==date||(i===0?date!==today:Date.parse(date)-Date.parse(d.time[i-1])!==86400000))throw Error('Invalid forecast date');const max=num(d.temperature_2m_max[i],-100,65),min=num(d.temperature_2m_min[i],-100,65);if(min>max)throw Error('Inverted range');return{date,weatherCode:code(d.weather_code[i]),tempMax:Math.round(max),tempMin:Math.round(min),precipProb:num(d.precipitation_probability_max[i],0,100),uvIndex:num(d.uv_index_max[i],0,50)}});
+ if(c.is_day!==0&&c.is_day!==1)throw Error('Invalid daylight');
+ return{now:{time:c.time,temperature:Math.round(num(c.temperature_2m,-100,65)),apparentTemperature:Math.round(num(c.apparent_temperature,-120,80)),humidity:num(c.relative_humidity_2m,0,100),precipitation:num(c.precipitation,0,500),windSpeed:num(c.wind_speed_10m,0,500),weatherCode:code(c.weather_code),isDay:c.is_day===1},daily};
 }
 
-/**
- * 取得天氣資料。優先讀 Cloudflare Cache API；未命中時請求 Open-Meteo 並回寫快取。
- * 快取讀寫失敗都會自動降級（不因此丟失資料）；整體失敗才回傳 null，由元件端優雅降級。
- */
-export async function getWeather(caches?: CacheLike): Promise<WeatherData | null> {
-  const url = buildRequestUrl();
-  const store = caches?.default;
-
-  // 1. 快取命中直接回傳
-  if (store) {
-    try {
-      const cached = await store.match(url);
-      if (cached) {
-        const payload = (await cached.json()) as OpenMeteoResponse;
-        const data = normalize(payload);
-        if (data) return data;
-      }
-    } catch {
-      // 快取讀取失敗時略過，改走網路請求
-    }
-  }
-
-  try {
-    // 2. 請求 Open-Meteo
-    // 雙重逾時保險：AbortSignal 在部分 serverless runtime 未必生效，
-    // 再以 Promise.race 施加硬性上限，確保 SSR 不會因外部請求掛起而無法產生回應。
-    let timer: ReturnType<typeof setTimeout> | undefined;
-    let res: Response | undefined;
-    try {
-      res = await Promise.race<Response>([
-        fetch(url, {
-          headers: { accept: 'application/json' },
-          signal: AbortSignal.timeout(WEATHER_TIMEOUT_MS),
-        }),
-        new Promise<Response>((_, reject) => {
-          timer = setTimeout(() => reject(new Error('weather request timeout')), WEATHER_TIMEOUT_MS);
-        }),
-      ]);
-    } finally {
-      if (timer) clearTimeout(timer);
-    }
-    if (!res || !res.ok) return null;
-    const payload = (await res.json()) as OpenMeteoResponse;
-
-    // 3. 回寫 Cache API（body 已被讀取，需以新 Response 寫入；寫入失敗不影響回傳）
-    if (store) {
-      try {
-        const copy = new Response(JSON.stringify(payload), {
-          headers: {
-            'content-type': 'application/json',
-            'cache-control': `public, max-age=${CACHE_TTL_SECONDS}`,
-          },
-        });
-        await store.put(url, copy);
-      } catch {
-        // 略過快取寫入失敗
-      }
-    }
-
-    return normalize(payload);
-  } catch {
-    return null;
-  }
+/** Native SSR/server-island data. Invalid cache never becomes a successful forecast. */
+export async function getWeather(caches?: CacheLike, context?: WeatherContext): Promise<WeatherData|null> {
+ const url=buildRequestUrl(),store=caches?.default ?? (globalThis as unknown as {caches?:CacheLike}).caches?.default; if(store)try{const hit=await store.match(url);if(hit)return normalize(await hit.json())}catch{}
+ const controller=new AbortController();let timer:ReturnType<typeof setTimeout>|undefined;
+ try{
+  const data=await Promise.race([ (async()=>{const res=await fetch(url,{headers:{accept:'application/json'},signal:controller.signal});if(!res.ok)throw Error('Provider unavailable');const raw=await res.json();const parsed=normalize(raw);if(store){const write=Promise.resolve().then(()=>store.put(url,new Response(JSON.stringify(raw),{headers:{'content-type':'application/json','cache-control':`public,max-age=${CACHE_TTL_SECONDS}`}}))).catch(()=>{});try{context?.waitUntil(write)}catch{} }return parsed})(),new Promise<never>((_,reject)=>{timer=setTimeout(()=>{controller.abort();reject(Error('Weather timeout'))},WEATHER_TIMEOUT_MS)})]);return data;
+ }catch{return null}finally{if(timer)clearTimeout(timer)}
 }
 
 // WMO Weather interpretation codes（https://open-meteo.com/en/docs 附對照表）

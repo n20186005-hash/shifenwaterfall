@@ -12,13 +12,13 @@ interface Props {
 const {
   title,
   description,
-  image = '/images/shifen-waterfall-hero.jpg',
+  image = '/images/shifen-zairon.jpg',
   robots = 'index,follow,max-image-preview:large',
 } = Astro.props;
 
 const absoluteUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 const absoluteImage = Astro.site ? new URL(image, Astro.site).href : undefined;
-const isHome = Astro.url.pathname === '/';
+
 ---
 <!doctype html>
 <html lang="zh-Hant-TW">
@@ -30,7 +30,7 @@ const isHome = Astro.url.pathname === '/';
     <meta name="description" content={description} />
     <meta name="geo.region" content="TW-NWT" />
     <meta name="geo.placename" content="新北市平溪區十分瀑布" />
-    <meta name="ICBM" content="25.0482681, 121.7846723" />
+    <meta name="ICBM" content="25.0489609, 121.7874508" />
     <title>{title}</title>
     {absoluteUrl && <link rel="canonical" href={absoluteUrl} />}
     <meta name="application-name" content={SITE_NAME} />
@@ -56,42 +56,7 @@ const isHome = Astro.url.pathname === '/';
 
     <slot name="head" />
 
-    <!-- GA4 僅在使用者於 Cookie 設定頁明確啟用分析型 Cookie 後載入；同意更新時（consent-updated）立即生效。 -->
-    <script is:inline>
-      (() => {
-        const GA_ID = 'G-HXM22WWPKP';
-        const KEY = 'shifen-cookie-preferences-v1';
-
-        function loadGtag() {
-          if (window.__shifenGaLoaded) return;
-          window.__shifenGaLoaded = true;
-          window.dataLayer = window.dataLayer || [];
-          window.gtag = function(){ window.dataLayer.push(arguments); };
-          window.gtag('js', new Date());
-          window.gtag('config', GA_ID, { anonymize_ip: true });
-          const script = document.createElement('script');
-          script.async = true;
-          script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
-          script.dataset.service = 'google-analytics';
-          document.head.appendChild(script);
-        }
-
-        function shouldLoad() {
-          try {
-            const saved = JSON.parse(localStorage.getItem(KEY) || '{}');
-            return saved.analytics === true;
-          } catch (_) {
-            return false;
-          }
-        }
-
-        if (shouldLoad()) loadGtag();
-
-        window.addEventListener('consent-updated', () => {
-          if (shouldLoad()) loadGtag();
-        });
-      })();
-    </script>
+    <script is:inline src="/analytics.js"></script>
   </head>
   <body>
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:shadow-lg">跳到主要內容</a>
@@ -114,7 +79,7 @@ const isHome = Astro.url.pathname === '/';
           <a href="/#faq" class="hover:text-[#0d2b26]">常見問答</a>
           <a href="/#map" class="btn btn-primary !px-4 !py-2">地圖導航</a>
         </nav>
-        <a href={isHome ? '#map' : '/#map'} class="btn btn-primary !px-4 !py-2 text-sm lg:hidden">地圖</a>
+        <details class="relative lg:hidden"><summary class="btn btn-primary cursor-pointer !px-4 !py-2">導覽</summary><nav aria-label="行動導覽" class="absolute right-0 top-full z-50 mt-2 grid w-52 gap-3 rounded-2xl border bg-white p-5 text-sm text-[#0d2b26] shadow-xl"><a href="/#visit">時間與門票</a><a href="/#transport">交通與步道</a><a href="/#weather">天氣</a><a href="/#itinerary">行程</a><a href="/#map">地圖</a><a href="/cookie-settings/">Cookie 設定</a></nav></details>
       </div>
     </header>
 
@@ -128,7 +93,7 @@ const isHome = Astro.url.pathname === '/';
           <div>
             <img src="/icons/logo.svg" alt={SITE_NAME} width="184" height="52" class="mb-5 h-12 w-auto rounded-xl bg-white px-2" />
             <p class="max-w-2xl text-sm leading-7 text-white/72">本網站為一個獨立的非營利遊客資訊指南項目，與任何政府機構或官方組織均無隸屬關係。</p>
-            <p class="mt-3 max-w-2xl text-sm leading-7 text-white/72">本站景點資訊均參考並對照考證自新北市政府、新北市政府觀光旅遊局與交通部觀光署公開資料，不包含任何商業性推薦。</p>
+            <p class="mt-3 max-w-2xl text-sm leading-7 text-white/72">開放與費用以新北旅客景點頁及當期公告為依據；地圖快照、建議行程與歷史照片各有適用範圍。</p>
             <p class="mt-3 max-w-2xl text-sm leading-7 text-white/72">圖片產權：本網站所展示的所有圖片產權及版權均歸原攝影者所有；使用時依各圖片原始授權條款標示。</p>
           </div>
           <div class="grid grid-cols-2 gap-6 text-sm sm:grid-cols-3 lg:justify-self-end">

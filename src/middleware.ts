@@ -1,0 +1,2 @@
+import {defineMiddleware} from 'astro:middleware';
+export const onRequest=defineMiddleware(async(context,next)=>{if(['/404','/404.html'].includes(context.url.pathname))return context.rewrite('/404/');const response=await next();if(response.status!==404&&context.url.pathname!=='/404/')return response;const headers=new Headers(response.headers);headers.delete('Location');headers.set('X-Robots-Tag','noindex');headers.set('Cache-Control','no-store');return new Response(context.request.method==='HEAD'?null:response.body,{status:404,headers})});

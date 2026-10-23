@@ -1,0 +1,5 @@
+---
+const {kind='zairon'}=Astro.props;
+const photo=kind==='andrew'?{url:'https://commons.wikimedia.org/wiki/File:Shifen_Waterfall.jpeg',author:'Andrewhaimerl',date:'2016年3月20日',license:'CC BY 4.0',link:'https://creativecommons.org/licenses/by/4.0/'}:{url:'https://commons.wikimedia.org/wiki/File:Shifen_Shifen-Wasserfall_01.jpg',author:'Zairon',date:'2016年11月9日',license:'CC BY-SA 4.0',link:'https://creativecommons.org/licenses/by-sa/4.0/'};
+---
+<span class="text-xs leading-6"><a class="underline" href={photo.url}>攝影：{photo.author} · {photo.date}</a> · <a class="underline" href={photo.link}>{photo.license}</a> · Wikimedia縮圖，顯示可能裁切；歷史影像。{kind!=='andrew'&&'裁切衍生部分沿用CC BY-SA 4.0。'}</span>

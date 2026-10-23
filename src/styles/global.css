@@ -47,6 +47,7 @@ a { color: inherit; }
 .btn-primary:hover { transform:translateY(-2px); background:#133a33; }
 .btn-secondary { background:#fff; border:1px solid #d8e6e1; color:var(--forest-900); }
 .btn-secondary:hover { transform:translateY(-2px); border-color:#aacbc0; }
+.btn.hero-visit-cta { background:#fff; color:#0d2b26; }
 
 .water-rule { height:1px; background:linear-gradient(90deg, transparent, #8bcab8, transparent); }
 .mist-bg { background:
