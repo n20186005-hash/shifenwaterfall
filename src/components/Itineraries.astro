@@ -1,4 +1,8 @@
 ---
+import { getGuidesByCategory } from '../data/guides';
+
 const plans=[['只看瀑布','先確認最後入園，為抵達入口、走步道與折返預留緩衝；依體力選開放平台，不追求每個角度都走完。'],['親子、長輩或輔具同行','先問入口動線與休息需求，縮短停留點數量。雨天濕滑、階梯或人流可能改變原計畫，保留原路折返的彈性。'],['串連老街與車站','把觀瀑、老街與乘車拆成不同段落，先查回程班次；天燈體驗另問指定區域、費用與安全條件，不在營運軌道逗留。']];
+
+const itineraries = getGuidesByCategory('itineraries');
 ---
-<section id="itinerary" class="section bg-white"><div class="container"><p class="section-kicker">行程安排</p><h2 class="section-title">少排一站，留足折返時間</h2><p class="section-copy">以下是可依體力調整的編輯建議，並非保證行程或套遊產品。</p><div class="mt-8 grid gap-5 md:grid-cols-3">{plans.map(([title,text])=><article class="card p-7"><h3 class="text-xl font-bold">{title}</h3><p class="mt-4">{text}</p></article>)}</div></div></section>
+<section id="itinerary" class="section bg-white"><div class="container"><p class="section-kicker">行程安排</p><h2 class="section-title">少排一站，留足折返時間</h2><p class="section-copy">以下是可依體力調整的編輯建議，並非保證行程或套遊產品。</p><div class="mt-8 grid gap-5 md:grid-cols-3">{plans.map(([title,text])=><article class="card p-7"><h3 class="text-xl font-bold">{title}</h3><p class="mt-4">{text}</p></article>)}</div><div class="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-3">{itineraries.map((guide)=><a href={`/${guide.slug}/`} class="card px-5 py-5 transition hover:-translate-y-0.5 hover:border-[#aacbc0] hover:bg-white"><span class="font-semibold text-[#0d2b26]">{guide.h1}</span><span class="mt-2 block text-sm leading-7 text-[#4a6a62]">{guide.intro}</span></a>)}</div></div></section>

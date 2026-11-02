@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { guideCategories } from '../data/guides';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: '十分瀑布旅遊指南總覽',
+  url: 'https://shifenwaterfall.com/guides/',
+  description: '集中整理十分瀑布的參觀、交通、老街、餐飲與行程指南，方便旅客先依問題類型找答案。',
+  inLanguage: 'zh-Hant-TW',
+};
+---
+<BaseLayout title="十分瀑布旅遊指南總覽｜新北市平溪旅遊指南" description="把十分瀑布的開放時間、門票、停車、交通、老街、美食與半日遊內容整理成清楚的分類入口。">
+  <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+
+  <section class="relative overflow-hidden bg-[#071d1a] text-white">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(95,184,163,.35),transparent_34%),radial-gradient(circle_at_bottom_right,rgba(214,162,78,.2),transparent_24%)]"></div>
+    <div class="container relative py-16 sm:py-20">
+      <p class="section-kicker !text-[#9dd8c8]">旅遊指南</p>
+      <h1 class="mt-4 max-w-4xl font-serif text-4xl font-bold leading-tight sm:text-6xl">十分瀑布旅遊指南總覽</h1>
+      <p class="mt-6 max-w-3xl text-lg text-white/88">從「今天有沒有開園」到「半日遊怎麼排」，先按問題類型選欄目，比從首頁一路往下翻更快。</p>
+    </div>
+  </section>
+
+  <section class="section mist-bg">
+    <div class="container">
+      <div class="grid gap-5 lg:grid-cols-2">
+        {guideCategories.map((category) => (
+          <article class="card p-7">
+            <p class="section-kicker">{category.label}</p>
+            <h2 class="mt-3 text-2xl font-bold text-[#0d2b26]">{category.title}</h2>
+            <p class="mt-4 text-[#40504c]">{category.description}</p>
+            <a href={`/${category.slug}/`} class="mt-6 inline-flex font-semibold text-[#0d2b26] underline decoration-[#8cbfb0] underline-offset-4">
+              進入欄目
+            </a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

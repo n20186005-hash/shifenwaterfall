@@ -1,0 +1,11 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import { guideMap } from '../../data/guides';
+
+const guide = guideMap.get('transport/bus-795');
+
+if (!guide) {
+  throw new Error('Missing guide: transport/bus-795');
+}
+---
+<GuidePage guide={guide} />

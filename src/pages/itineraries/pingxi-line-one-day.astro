@@ -1,0 +1,11 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import { guideMap } from '../../data/guides';
+
+const guide = guideMap.get('itineraries/pingxi-line-one-day');
+
+if (!guide) {
+  throw new Error('Missing guide: itineraries/pingxi-line-one-day');
+}
+---
+<GuidePage guide={guide} />

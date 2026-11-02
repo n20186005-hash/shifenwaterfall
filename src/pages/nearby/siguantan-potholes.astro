@@ -1,0 +1,11 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import { guideMap } from '../../data/guides';
+
+const guide = guideMap.get('nearby/siguantan-potholes');
+
+if (!guide) {
+  throw new Error('Missing guide: nearby/siguantan-potholes');
+}
+---
+<GuidePage guide={guide} />

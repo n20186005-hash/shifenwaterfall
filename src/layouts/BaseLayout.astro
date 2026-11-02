@@ -67,19 +67,17 @@ const absoluteImage = Astro.site ? new URL(image, Astro.site).href : undefined;
           <img src="/icons/logo.svg" alt={SITE_NAME} width="184" height="52" class="h-12 w-auto" />
         </a>
         <nav aria-label="主要導覽" class="hidden items-center gap-5 text-sm font-semibold text-[#355b51] lg:flex">
+          <a href="/guides/" class="hover:text-[#0d2b26]">旅遊指南</a>
           <a href="/#about" class="hover:text-[#0d2b26]">瀑布特色</a>
-          <a href="/#history" class="hover:text-[#0d2b26]">歷史傳說</a>
-          <a href="/#visit" class="hover:text-[#0d2b26]">開放與費用</a>
-          <a href="/#transport" class="hover:text-[#0d2b26]">交通停車</a>
-          <a href="/#weather" class="hover:text-[#0d2b26]">天氣</a>
-          <a href="/#season" class="hover:text-[#0d2b26]">季節策略</a>
-          <a href="/#itinerary" class="hover:text-[#0d2b26]">行程推薦</a>
-          <a href="/#facilities" class="hover:text-[#0d2b26]">實用設施</a>
-          <a href="/#nearby" class="hover:text-[#0d2b26]">周邊探索</a>
+          <a href="/visit/" class="hover:text-[#0d2b26]">開放與費用</a>
+          <a href="/transport/" class="hover:text-[#0d2b26]">交通停車</a>
+          <a href="/nearby/" class="hover:text-[#0d2b26]">周邊探索</a>
+          <a href="/food/" class="hover:text-[#0d2b26]">美食補給</a>
+          <a href="/itineraries/" class="hover:text-[#0d2b26]">行程推薦</a>
           <a href="/#faq" class="hover:text-[#0d2b26]">常見問答</a>
           <a href="/#map" class="btn btn-primary !px-4 !py-2">地圖導航</a>
         </nav>
-        <details class="relative lg:hidden"><summary class="btn btn-primary cursor-pointer !px-4 !py-2">導覽</summary><nav aria-label="行動導覽" class="absolute right-0 top-full z-50 mt-2 grid w-52 gap-3 rounded-2xl border bg-white p-5 text-sm text-[#0d2b26] shadow-xl"><a href="/#visit">時間與門票</a><a href="/#transport">交通與步道</a><a href="/#weather">天氣</a><a href="/#itinerary">行程</a><a href="/#map">地圖</a><a href="/cookie-settings/">Cookie 設定</a></nav></details>
+        <details class="relative lg:hidden"><summary class="btn btn-primary cursor-pointer !px-4 !py-2">導覽</summary><nav aria-label="行動導覽" class="absolute right-0 top-full z-50 grid w-56 gap-3 rounded-2xl border bg-white p-5 text-sm text-[#0d2b26] shadow-xl"><a href="/guides/">旅遊指南總覽</a><a href="/visit/">時間與門票</a><a href="/transport/">交通與步道</a><a href="/nearby/">周邊探索</a><a href="/itineraries/">行程安排</a><a href="/#map">地圖</a><a href="/cookie-settings/">Cookie 設定</a></nav></details>
       </div>
     </header>
 
@@ -100,9 +98,11 @@ const absoluteImage = Astro.site ? new URL(image, Astro.site).href : undefined;
             <div>
               <p class="mb-3 font-bold text-white">旅遊資訊</p>
               <div class="flex flex-col gap-2 text-white/68">
-                <a href="/#visit" class="hover:text-white">開放與費用</a>
-                <a href="/#transport" class="hover:text-white">交通方式</a>
-                <a href="/#nearby" class="hover:text-white">周邊景點</a>
+                <a href="/guides/" class="hover:text-white">旅遊指南總覽</a>
+                <a href="/visit/" class="hover:text-white">開放與費用</a>
+                <a href="/transport/" class="hover:text-white">交通方式</a>
+                <a href="/nearby/" class="hover:text-white">周邊景點</a>
+                <a href="/food/" class="hover:text-white">美食補給</a>
               </div>
             </div>
             <div>

@@ -1,0 +1,166 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import type { GuidePageData } from '../data/guides';
+
+const { guide } = Astro.props as { guide: GuidePageData };
+const absoluteUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
+const breadcrumbs = [
+  { name: '首頁', item: 'https://shifenwaterfall.com/' },
+  { name: guide.h1, item: absoluteUrl ?? `https://shifenwaterfall.com/${guide.slug}/` },
+];
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: breadcrumbs.map((crumb, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: crumb.name,
+    item: crumb.item,
+  })),
+};
+const webpageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: guide.h1,
+  url: absoluteUrl,
+  description: guide.description,
+  dateModified: guide.updated,
+  about: {
+    '@type': 'TouristAttraction',
+    name: '十分瀑布',
+    alternateName: 'Shifen Waterfall',
+    url: 'https://shifenwaterfall.com/',
+  },
+  inLanguage: 'zh-Hant-TW',
+};
+const faqSchema = guide.faqs.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: guide.faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.q,
+        acceptedAnswer: { '@type': 'Answer', text: faq.a },
+      })),
+    }
+  : undefined;
+---
+<BaseLayout title={guide.title} description={guide.description}>
+  <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(webpageSchema)}></script>
+  <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)}></script>
+  {faqSchema && (
+    <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>
+  )}
+
+  <section class="relative overflow-hidden bg-[#071d1a] text-white">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(95,184,163,.35),transparent_34%),radial-gradient(circle_at_bottom_right,rgba(214,162,78,.2),transparent_24%)]"></div>
+    <div class="container relative py-16 sm:py-20">
+      <nav aria-label="麵包屑" class="text-sm text-white/70">
+        <a href="/" class="hover:text-white">首頁</a>
+        <span class="px-2">/</span>
+        <span>{guide.h1}</span>
+      </nav>
+      <p class="section-kicker !mt-6 !text-[#9dd8c8]">{guide.sectionLabel}</p>
+      <h1 class="mt-4 max-w-4xl font-serif text-4xl font-bold leading-tight sm:text-6xl">{guide.h1}</h1>
+      <p class="mt-6 max-w-3xl text-lg text-white/88">{guide.intro}</p>
+
+      <div class="mt-8 grid gap-4 lg:grid-cols-[1.25fr_.75fr]">
+        <div class="rounded-[1.75rem] border border-white/16 bg-white/8 p-6 backdrop-blur">
+          <p class="text-sm font-semibold tracking-wide text-[#9dd8c8]">先回答</p>
+          <h2 class="mt-3 text-2xl font-bold">{guide.question}</h2>
+          <p class="mt-4 text-white/86">{guide.answer}</p>
+        </div>
+        <div class="rounded-[1.75rem] border border-white/16 bg-white/8 p-6 backdrop-blur">
+          <p class="text-sm font-semibold tracking-wide text-[#9dd8c8]">更新日期</p>
+          <p class="mt-3 text-2xl font-bold">{guide.updated}</p>
+          <p class="mt-4 text-white/80">本站是獨立旅客指南，實際開放、營運與店家資訊仍以官方或現場為準。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-b bg-white">
+    <div class="container grid gap-4 py-8 md:grid-cols-3">
+      {guide.facts.map((fact) => (
+        <article class="card p-6">
+          <p class="section-kicker">{fact.label}</p>
+          <h2 class="mt-3 text-2xl font-bold text-[#0d2b26]">{fact.value}</h2>
+          {fact.note && <p class="mt-3 text-sm text-[#4a5f59]">{fact.note}</p>}
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid gap-10 lg:grid-cols-[1.15fr_.85fr]">
+      <div class="space-y-6">
+        {guide.sections.map((section, index) => (
+          <article class="card p-7 sm:p-8">
+            <p class="section-kicker">重點 {index + 1}</p>
+            <h2 class="mt-3 text-2xl font-bold text-[#0d2b26]">{section.title}</h2>
+            <div class="mt-4 space-y-4 text-[#40504c]">
+              {section.paragraphs.map((paragraph) => (
+                <p>{paragraph}</p>
+              ))}
+            </div>
+            {section.bullets && (
+              <ul class="mt-5 list-disc space-y-2 pl-5 text-[#40504c]">
+                {section.bullets.map((bullet) => (
+                  <li>{bullet}</li>
+                ))}
+              </ul>
+            )}
+          </article>
+        ))}
+      </div>
+
+      <aside class="space-y-6">
+        <section class="card p-7">
+          <p class="section-kicker">延伸閱讀</p>
+          <h2 class="mt-3 text-2xl font-bold text-[#0d2b26]">把下一步也安排好</h2>
+          <div class="mt-5 flex flex-col gap-3">
+            {guide.related.map((link) => (
+              <a href={link.href} class="rounded-2xl border border-[#dce9e4] px-4 py-4 font-semibold text-[#0d2b26] transition hover:border-[#aacbc0] hover:bg-[#f7fbf9]">
+                {link.label}
+              </a>
+            ))}
+          </div>
+        </section>
+
+        <section class="card p-7">
+          <p class="section-kicker">資料來源</p>
+          <h2 class="mt-3 text-2xl font-bold text-[#0d2b26]">你可以再往下查</h2>
+          <div class="mt-5 space-y-4 text-[#40504c]">
+            {guide.sources.map((source) => (
+              <div class="rounded-2xl bg-[#f7fbf9] px-4 py-4">
+                {source.href ? (
+                  <a href={source.href} class="font-semibold text-[#0d2b26] underline decoration-[#8cbfb0] underline-offset-4">
+                    {source.label}
+                  </a>
+                ) : (
+                  <p class="font-semibold text-[#0d2b26]">{source.label}</p>
+                )}
+                {source.note && <p class="mt-2 text-sm">{source.note}</p>}
+              </div>
+            ))}
+          </div>
+        </section>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section mist-bg">
+    <div class="container max-w-4xl">
+      <p class="section-kicker">常見問題</p>
+      <h2 class="section-title">出發前最常卡住的地方</h2>
+      <div class="mt-8 space-y-4">
+        {guide.faqs.map((faq) => (
+          <details class="card p-6">
+            <summary class="cursor-pointer font-bold text-[#0d2b26]">{faq.q}</summary>
+            <p class="mt-4 text-[#40504c]">{faq.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

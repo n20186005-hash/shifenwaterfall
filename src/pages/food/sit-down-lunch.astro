@@ -1,0 +1,11 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import { guideMap } from '../../data/guides';
+
+const guide = guideMap.get('food/sit-down-lunch');
+
+if (!guide) {
+  throw new Error('Missing guide: food/sit-down-lunch');
+}
+---
+<GuidePage guide={guide} />

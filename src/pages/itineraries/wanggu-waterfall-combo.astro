@@ -1,0 +1,11 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import { guideMap } from '../../data/guides';
+
+const guide = guideMap.get('itineraries/wanggu-waterfall-combo');
+
+if (!guide) {
+  throw new Error('Missing guide: itineraries/wanggu-waterfall-combo');
+}
+---
+<GuidePage guide={guide} />

@@ -1,0 +1,11 @@
+---
+import GuideCategoryPage from '../../components/GuideCategoryPage.astro';
+import { getGuidesByCategory, guideCategoryMap } from '../../data/guides';
+
+const category = guideCategoryMap.get('food');
+
+if (!category) {
+  throw new Error('Missing guide category: food');
+}
+---
+<GuideCategoryPage category={category} guides={getGuidesByCategory('food')} />

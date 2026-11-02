@@ -1,0 +1,11 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import { guideMap } from '../../data/guides';
+
+const guide = guideMap.get('visit/closure-check');
+
+if (!guide) {
+  throw new Error('Missing guide: visit/closure-check');
+}
+---
+<GuidePage guide={guide} />

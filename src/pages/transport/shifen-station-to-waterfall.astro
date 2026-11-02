@@ -1,0 +1,11 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import { guideMap } from '../../data/guides';
+
+const guide = guideMap.get('transport/shifen-station-to-waterfall');
+
+if (!guide) {
+  throw new Error('Missing guide: transport/shifen-station-to-waterfall');
+}
+---
+<GuidePage guide={guide} />

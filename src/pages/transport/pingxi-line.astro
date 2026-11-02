@@ -1,0 +1,11 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import { guideMap } from '../../data/guides';
+
+const guide = guideMap.get('transport/pingxi-line');
+
+if (!guide) {
+  throw new Error('Missing guide: transport/pingxi-line');
+}
+---
+<GuidePage guide={guide} />

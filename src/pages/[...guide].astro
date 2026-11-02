@@ -1,0 +1,12 @@
+---
+import GuidePage from '../components/GuidePage.astro';
+import { guideMap } from '../data/guides';
+
+const slug = Astro.params.guide;
+const guide = slug ? guideMap.get(slug) : undefined;
+
+if (!guide) {
+  return Astro.rewrite('/404/');
+}
+---
+<GuidePage guide={guide} />
