@@ -6,11 +6,21 @@ const { place } = Astro.props as { place: PlaceDetails };
   <div class="container grid gap-6 lg:grid-cols-2">
     <article class="card p-7">
       <h2 class="section-title">關於{place.name}</h2>
-      {place.manager && <p class="section-copy">{place.manager}</p>}
+      {place.manager && (
+        <div class="mt-4">
+          <h3 class="font-semibold text-[#0d2b26]">管理與營運</h3>
+          <p class="mt-2 text-[#40504c]">{place.manager}</p>
+          {place.managerSource && <a class="mt-2 inline-block text-sm font-semibold underline" href={place.managerSource}>查閱管理或營運資料</a>}
+        </div>
+      )}
+      {place.about && <p class="section-copy">{place.about}</p>}
       <dl class="mt-5 space-y-3 text-[#40504c]">
         <div><dt class="font-semibold">所在地區</dt><dd>新北市{place.district}區</dd></div>
         <div><dt class="font-semibold">抵達位置</dt><dd>{place.entry}</dd></div>
         {place.address && <div><dt class="font-semibold">地址</dt><dd>{place.address}</dd></div>}
+        {place.lat !== undefined && place.lon !== undefined && (
+          <div><dt class="font-semibold">景點座標</dt><dd>{place.lat}, {place.lon}</dd></div>
+        )}
         {place.hours && <div><dt class="font-semibold">開放時間</dt><dd>{place.hours}</dd></div>}
         {place.fee && <div><dt class="font-semibold">門票與體驗費用</dt><dd>{place.fee}</dd></div>}
       </dl>

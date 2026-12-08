@@ -11,9 +11,11 @@ export interface PlaceDetails {
   entry: string;
   district: string;
   address?: string;
-  hours?: string;
   fee?: string;
   manager?: string;
+  managerSource?: string;
+  about?: string;
+  hours?: string;
   image?: string;
   transport?: string;
   source?: string;
@@ -25,7 +27,8 @@ export interface PlaceDetails {
 export function placeDetails(place: (typeof places)[number]): PlaceDetails {
   return {
     ...place,
-    map: mapsFor(`${place.name} 新北市${place.district}區`),
+    about: place.story,
+    map: mapsFor(`${place.mapName ?? place.name} 新北市${place.district}區`),
   };
 }
 
@@ -56,7 +59,7 @@ export const existingPlaceBySlug = new Map<string, PlaceDetails>(
 export const nearbyGuides: GuidePageData[] = places.map((place) => {
   const details = placeDetails(place);
   const address = details.address ?? `新北市${place.district}區 · ${place.entry}`;
-  const [arrival, ...walk] = place.route.replace(/。$/, '').split(/[；]/u);
+  const [arrival, ...walk] = place.route.replace(/。$/, '').replace(/，(?=先|再|下車後)/gu, '；').split('；');
   const next = places.filter((candidate) =>
     candidate.district === place.district && candidate.slug !== place.slug
   ).sort((a, b) =>
@@ -82,13 +85,21 @@ export const nearbyGuides: GuidePageData[] = places.map((place) => {
     ],
     sections: [
       {
+        title: '遊覽建議',
+        paragraphs: [place.visitTips],
+      },
+      {
+        title: `在${place.name}看什麼`,
+        paragraphs: [place.observation],
+      },
+      {
         title: '交通方式與遊覽路線',
         paragraphs: [],
         steps: [arrival + '。', ...walk.map((step) => step + '。')],
       },
       {
         title: '拍照位置',
-        paragraphs: [place.photoSpot],
+        paragraphs: [place.photoSpot, place.secondPhotoSpot],
       },
     ],
     faqs: [
@@ -96,6 +107,7 @@ export const nearbyGuides: GuidePageData[] = places.map((place) => {
       { q: `${place.name}要走多久？`, a: `建議停留 ${place.stay}。轉車、排隊和前往下一站的時間另外預留。` },
       { q: `${place.name}從哪裡拍照？`, a: place.photoSpot },
       { q: `抵達${place.name}後先往哪一段走？`, a: place.route },
+      { q: place.localQuestion, a: place.localAnswer },
       ...(place.fee ? [{ q: `${place.name}的門票或體驗費用是多少？`, a: place.fee }] :
         next.slice(0, 1).map((candidate) => ({
           q: `逛完${place.name}還能接哪一站？`,
@@ -108,6 +120,7 @@ export const nearbyGuides: GuidePageData[] = places.map((place) => {
     ],
     sources: [
       { label: '新北市觀光旅遊網：景點資料與照片', href: place.source },
+      ...(place.managerSource ? [{ label: '管理與開放公告', href: place.managerSource }] : []),
       { label: '臺鐵：時刻與轉乘查詢', href: 'https://www.railway.gov.tw/' },
     ],
   };
