@@ -1,4 +1,6 @@
 import places from './nearby-places.json';
+import visitNotes from './nearby-visit-notes.json';
+import { olderPlaceDetails } from './nearby-old-details';
 import type { GuidePageData } from './guides';
 
 export const nearbyPlaces = places;
@@ -6,8 +8,41 @@ export const nearbyPlaces = places;
 const mapsFor = (query: string) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 
+interface PlaceRating {
+  score: number;
+  source: string;
+  map: string;
+  checked: string;
+}
+
+interface VisitNotes {
+  rating?: PlaceRating;
+  precautions: string;
+  lodging: string;
+  fee?: string;
+  hours?: string;
+  image?: string;
+  photoSource?: string;
+  photoCredit?: string;
+  photoCaption?: string;
+}
+
+const notes: Record<string, VisitNotes> = visitNotes;
+
 export interface PlaceDetails {
   name: string;
+  kind: string;
+  stay: string;
+  observation: string;
+  advice: string;
+  steps: string[];
+  photoSpots: string[];
+  rating?: PlaceRating;
+  precautions: string;
+  lodging: string;
+  photoSource?: string;
+  photoCredit?: string;
+  photoCaption?: string;
   entry: string;
   district: string;
   address?: string;
@@ -22,14 +57,6 @@ export interface PlaceDetails {
   map: string;
   lat?: number;
   lon?: number;
-}
-
-export function placeDetails(place: (typeof places)[number]): PlaceDetails {
-  return {
-    ...place,
-    about: place.story,
-    map: mapsFor(`${place.mapName ?? place.name} 新北市${place.district}區`),
-  };
 }
 
 const waterfallPark = 'https://newtaipei.travel/zh-tw/attractions/detail/109612';
@@ -52,14 +79,32 @@ const existing = {
 export const existingPlaceBySlug = new Map<string, PlaceDetails>(
   Object.entries(existing).map(([slug, place]) => [
     `nearby/${slug}`,
-    { ...place, district: '平溪', map: mapsFor(`${place.name} 新北市平溪區`) },
+    {
+      ...notes[slug],
+      ...place,
+      ...olderPlaceDetails[slug as keyof typeof olderPlaceDetails],
+      district: '平溪',
+      advice: notes[slug].precautions,
+      map: mapsFor(`${place.name} 新北市平溪區`),
+    },
   ]),
 );
 
 export const nearbyGuides: GuidePageData[] = places.map((place) => {
-  const details = placeDetails(place);
-  const address = details.address ?? `新北市${place.district}區 · ${place.entry}`;
+  const address = place.address ?? `新北市${place.district}區 · ${place.entry}`;
   const [arrival, ...walk] = place.route.replace(/。$/, '').replace(/，(?=先|再|下車後)/gu, '；').split('；');
+  const steps = [arrival + '。', ...walk.map((step) => step + '。')];
+  if (steps.length === 1) steps.push(place.visitTips);
+  const details: PlaceDetails = {
+    ...notes[place.slug],
+    ...place,
+    about: place.story,
+    advice: place.visitTips,
+    transport: arrival + '。',
+    steps,
+    photoSpots: [place.photoSpot, place.secondPhotoSpot],
+    map: mapsFor(`${place.mapName ?? place.name} 新北市${place.district}區`),
+  };
   const next = places.filter((candidate) =>
     candidate.district === place.district && candidate.slug !== place.slug
   ).sort((a, b) =>
@@ -95,7 +140,7 @@ export const nearbyGuides: GuidePageData[] = places.map((place) => {
       {
         title: '交通方式與遊覽路線',
         paragraphs: [],
-        steps: [arrival + '。', ...walk.map((step) => step + '。')],
+        steps,
       },
       {
         title: '拍照位置',

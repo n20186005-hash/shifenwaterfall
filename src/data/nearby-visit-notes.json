@@ -1,0 +1,415 @@
+{
+  "jingtong-station": {
+    "precautions": "列車進站時站在月台安全線後。拍木造站房可走到站前，把檢票通道留給旅客。",
+    "lodging": "想搭早班平溪線，可住瑞芳站附近；想先逛菁桐街區，可在平溪沿線找住宿後查首班車。",
+    "fee": "走站外街道看站房外觀可直接參觀；搭車另購臺鐵車票。",
+    "hours": "以臺鐵班次安排進出站，站外街區可另行散步。",
+    "rating": {
+      "score": 4.3,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110042",
+      "map": "https://www.google.com/maps?cid=1512093383638574895",
+      "checked": "2026-12-08"
+    }
+  },
+  "jingtong-sky-lantern-pavilion": {
+    "precautions": "先區分展館開放和天燈展演時段。看完晚間活動再離館的旅客，先查菁桐末班車。",
+    "lodging": "以菁桐、平溪為住宿範圍可減少晚間交通；住瑞芳就把活動時間與接駁一起排。",
+    "fee": "館內展演或祈福體驗的收費由場館現場提供。",
+    "rating": {
+      "score": 4.0,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/112529",
+      "map": "https://www.google.com/maps?cid=5398177245507818019",
+      "checked": "2026-12-08"
+    }
+  },
+  "jingtong-coal-memorial-park": {
+    "precautions": "礦口只從開放路段觀察，雨後避開覆葉的階梯，不扶老舊設施。",
+    "lodging": "以菁桐為上午第一站可搭配站房；住瑞芳便於搭鐵路進出平溪線。",
+    "fee": "公園散步與其他館舍的活動分開安排，進入相鄰展館按其票務規則。"
+  },
+  "pingxi-station": {
+    "precautions": "候車時留在月台安全線內，拍列車從站外的公開路徑取景。",
+    "lodging": "早上想拍月台與老街，可住平溪周邊；若還要去九份，可住瑞芳轉車。",
+    "fee": "搭車按臺鐵票價，站前往老街的公開道路可直接步行。"
+  },
+  "lingjiao-station": {
+    "precautions": "月台和巷道空間窄，留出候車與住家出入口；前往瀑布沿公開步行動線。",
+    "lodging": "可住平溪聚落，把嶺腳排在回程前一站；安排多條鐵路支線則以瑞芳轉乘較方便。",
+    "fee": "搭火車另購臺鐵車票。",
+    "hours": "依臺鐵嶺腳站當日班次安排進出。"
+  },
+  "new-pingxi-coal-museum": {
+    "precautions": "需要搭礦車時先詢問報到與體驗時間，留意模擬坑道及軌道上的場館指引。",
+    "lodging": "住十分附近可把園區留在第一站；住瑞芳就預留轉車及十分車站到園區的路程。",
+    "rating": {
+      "score": 4.2,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/402694",
+      "map": "https://www.google.com/maps?cid=5407501047544994015",
+      "checked": "2026-12-08"
+    }
+  },
+  "wufenshan-trail": {
+    "precautions": "稜線受風，雨後石階易滑；攜帶飲水，從同一合法入口折返，給返程多留一段時間。",
+    "lodging": "住十分便於清早到礦區側登山口；只想用鐵路接駁可住瑞芳，再接十分。",
+    "fee": "安排公共步道路線即可，隔鄰煤礦博物園區的入館門票另外計算。"
+  },
+  "sandiaoling-waterfall-trail": {
+    "precautions": "從合谷觀景處評估腳力與路況，再決定是否進後段。雨天不要跨溪或抄近路。",
+    "lodging": "住瑞芳可用鐵路接三貂嶺；想把九份與瀑布拆兩天，也可住九份後預留接駁。",
+    "fee": "沿開放的公眾步道健行；生態隧道是另一項遊覽，依其預約規則安排。",
+    "rating": {
+      "score": 4.4,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/302768",
+      "map": "https://www.google.com/maps?cid=4039129489714711726",
+      "checked": "2026-12-08"
+    }
+  },
+  "jiufen-old-street": {
+    "precautions": "基山街與豎崎路步行條件不同，石階濕時由基山街原路出入。",
+    "lodging": "想拍清早街景可住九份，訂房前確認提行李是否要走石階；多站轉乘以瑞芳方便。",
+    "fee": "老街公共巷道可直接走，餐飲、店家和收費展館各自計價。",
+    "rating": {
+      "score": 4.2,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/109990",
+      "map": "https://www.google.com/maps?cid=6851525733968553938",
+      "checked": "2026-12-08"
+    }
+  },
+  "shengping-theater": {
+    "precautions": "戲院在階梯與輕便路交會，排隊和看外觀時要留出斜坡轉角。",
+    "lodging": "住九份可將戲院排在夜宿後第一站；從瑞芳轉車者將末班回程留在行程上。"
+  },
+  "jiufen-gold-mine-museum": {
+    "precautions": "館舍在石碑巷，導航到金光路會到另一座館。參觀前先以石碑巷門牌作確認。",
+    "lodging": "要專看九份採礦和街屋，可住輕便路步行範圍；要去金瓜石就另排車程。",
+    "fee": "入館票務向九份金礦博物館查詢；金瓜石黃金博物館的票務各自計算。"
+  },
+  "houtong-cat-village": {
+    "precautions": "住宅門前保持安靜，貓咪睡著時不要抱牠或以閃燈近拍。",
+    "lodging": "可住瑞芳，上午到猴硐後再搭東部幹線或平溪線；想看九份夜景就將住宿安排在九份。",
+    "fee": "公開巷道可直接散步，餐飲和各展館各自計價。",
+    "hours": "白天走公開巷道；貓公所和店家各有營運時間。"
+  },
+  "houtong-miners-museum": {
+    "precautions": "午休前後確認館門；參觀原礦場事務所時沿開放展間，勿進未開放的工作空間。",
+    "lodging": "以瑞芳為住宿點便於搭車到猴硐；若還要逛九份，可在第二天另由瑞芳接公車。",
+    "fee": "展覽與團體導覽安排請向文史館詢問。",
+    "rating": {
+      "score": 4.6,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/403575",
+      "map": "https://www.google.com/maps?cid=15114346151107187083",
+      "checked": "2026-12-08"
+    }
+  },
+  "gold-museum": {
+    "precautions": "園區有坡道與階梯，先選主要展館；淘金等體驗要預留場次和候位。",
+    "lodging": "想分兩天走金瓜石與水湳洞，可住金瓜石或九份；用公車往返則先查末班。",
+    "rating": {
+      "score": 4.2,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/109620",
+      "map": "https://www.google.com/maps?cid=17328111731671389653",
+      "checked": "2026-12-08"
+    }
+  },
+  "quanjitang-temple": {
+    "precautions": "廟內參拜區讓香客先行，室內攝影依廟方指引，走茶壺山另備飲水。",
+    "lodging": "住金瓜石可將勸濟堂排在早上；住九份的旅客先排到祈堂路的交通。",
+    "fee": "公開參拜與廟方服務分開安排，供品與香油依個人需要。"
+  },
+  "teapot-mountain-trail": {
+    "precautions": "有強風、雨勢或岩面濕滑時從寬敞路段折返；把攀岩段和一般稜線散步分開規劃。",
+    "lodging": "住金瓜石可從勸濟堂側早起步；住九份要加上兩地間的轉乘時間。",
+    "fee": "由公開登山口走步道；黃金博物館展館與體驗的門票另外計算。",
+    "rating": {
+      "score": 4.6,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/109986",
+      "map": "https://www.google.com/maps?cid=15248817487158769024",
+      "checked": "2026-12-08"
+    }
+  },
+  "baoshishan-trail": {
+    "precautions": "平台迎風，帶小孩時從欄杆內側看海。陰雨可把步道改到金瓜石聚落短遊。",
+    "lodging": "金瓜石適合安排清早看山海，夜遊九份的旅客則可住九份再轉來勸濟堂。",
+    "fee": "做開放步道短停即可，停車依場地公告。",
+    "rating": {
+      "score": 4.5,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/402695",
+      "map": "https://www.google.com/maps?cid=17924201440793091998",
+      "checked": "2026-12-08"
+    }
+  },
+  "golden-waterfall": {
+    "precautions": "從金水公路旁的公開觀瀑位置看岩面，勿下到溪床，也別站在彎道路側攝影。",
+    "lodging": "可住九份或金瓜石，把瀑布和水湳洞合排；早出發可減少趕車。",
+    "fee": "公開觀瀑處可短停，交通與停車分開計算。",
+    "rating": {
+      "score": 4.3,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110626",
+      "map": "https://www.google.com/maps?cid=15828364329466619888",
+      "checked": "2026-12-08"
+    }
+  },
+  "shuinandong-smelter-ruins": {
+    "precautions": "取景留在公開觀景處，遺址圍欄後的空間屬管制範圍。",
+    "lodging": "住金瓜石或九份可把遺址和黃金瀑布排在同半天；搭公車先查水湳洞回程站。",
+    "fee": "從水湳洞公共觀景位置遠望，廠房不開放入內。",
+    "rating": {
+      "score": 4.4,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110923",
+      "map": "https://www.google.com/maps?cid=9193813264297970353",
+      "checked": "2026-12-08"
+    }
+  },
+  "shenao-fishing-harbor": {
+    "precautions": "沿港散步要給卸貨和漁船作業留出動線；海釣則依船家指定位置報到。",
+    "lodging": "住瑞芳可和鐵道自行車同遊；想繼續往八斗子、基隆港走，可住基隆車站周邊。",
+    "fee": "公開港邊步行與船班、海釣、餐飲各自安排。",
+    "hours": "白天在公開港邊散步；出海與餐飲按各業者時段。",
+    "rating": {
+      "score": 4.2,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110001",
+      "map": "https://www.google.com/maps?cid=0",
+      "checked": "2026-12-08"
+    }
+  },
+  "shenao-rail-bike": {
+    "precautions": "預約後照票面端點報到；單程到站還要另接交通。搭臺鐵的旅客給轉乘和步行留時間。",
+    "lodging": "住瑞芳適合與深澳漁港同排，住基隆則可接八斗子與濱海行程。"
+  },
+  "bitou-cape-trail": {
+    "precautions": "依路段公告選公開稜線，避開封閉的燈塔支線；海風強時改走低處。",
+    "lodging": "住瑞芳適合串九份，想清早沿海走多站則可住福隆，預留到鼻頭的交通。",
+    "fee": "開放步道可步行，停車及其他設施各自計費。",
+    "rating": {
+      "score": 4.6,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/402713",
+      "map": "https://www.google.com/maps?cid=11737656840218166253",
+      "checked": "2026-12-08"
+    }
+  },
+  "shuangxi-old-street": {
+    "precautions": "老店屋旁多為日常街道，拍照停在通行空間外側；市場與個別店家的營業時間分開看。",
+    "lodging": "住雙溪可早上逛長安街再走貢寮，想銜接海景就以福隆為另一晚落腳點。",
+    "fee": "公共街道可直接散步，店家消費各自計價。"
+  },
+  "hubaotan": {
+    "precautions": "山區降雨時改排雙溪老街，溪谷只走開放陸上路徑，回程回到原車輛停靠點。",
+    "lodging": "住雙溪市區較便於出發；就近找不到山區接駁時，留在市區安排步行景點。",
+    "fee": "沿公開陸上路徑短停，往返山區的交通另行安排。"
+  },
+  "buyanting-pavilion": {
+    "precautions": "102 市道路段彎多，先找合法停靠處；拍道路視角也留在亭旁。",
+    "lodging": "住雙溪或瑞芳都能把亭子當轉場短停；山稜低雲時不必為它繞路。",
+    "fee": "在亭旁公開空間觀景，沿途交通與停靠費用另計。",
+    "hours": "白天且山路通行時短停；有低雲或落石管制便改走其他路線。"
+  },
+  "gongliao-old-street": {
+    "precautions": "進街區前先查貢寮站的回程班次，過橋用人行動線。",
+    "lodging": "住福隆可另排海岸和舊草嶺隧道；住雙溪就以臺鐵接兩處老街。",
+    "fee": "公共街道可步行，店家消費各自計價。",
+    "rating": {
+      "score": 3.8,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/403565",
+      "map": "https://www.google.com/maps?cid=15878505129267703879",
+      "checked": "2026-12-08"
+    }
+  },
+  "fulong-beach": {
+    "precautions": "旗誌、水域開放和售票分開看，遇浪況警示改走開放的陸上區段。",
+    "lodging": "住福隆站到浴場之間，便於先走沙灘再騎隧道；訂房先看房客入場規則。",
+    "fee": "海水浴場採售票入場，沙雕活動及房客入場細則查福容大飯店福隆公告。",
+    "rating": {
+      "score": 4.2,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/109679",
+      "map": "https://www.google.com/maps?cid=16234811525495568572",
+      "checked": "2026-12-08"
+    }
+  },
+  "old-caoling-tunnel": {
+    "precautions": "預留清場前騎回自己要離開的一端；洞內沿正確方向行進，拍照先移出通行線。",
+    "lodging": "住福隆可從北口租車、騎回原處還車；從宜蘭返回則可留意石城一側交通。",
+    "fee": "隧道通行、租車及行程接駁各自安排，租車另向業者付費。",
+    "rating": {
+      "score": 4.5,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110829",
+      "map": "https://www.google.com/maps?cid=5383280566681987847",
+      "checked": "2026-12-08"
+    }
+  },
+  "sandiao-cape-lighthouse": {
+    "precautions": "岬角風大時把步行縮在園區公開範圍；下坡去漁村前確認交通。",
+    "lodging": "住福隆最便於早上串燈塔與卯澳；住石城一側則把東北角公路車程一起算。",
+    "fee": "由園區開放入口安排參觀，交通和停車分開計算。",
+    "rating": {
+      "score": 4.5,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110112",
+      "map": "https://www.google.com/maps?cid=17245168745174165273",
+      "checked": "2026-12-08"
+    }
+  },
+  "longdong-bay-trail": {
+    "precautions": "海崖步道留在護欄和開放範圍內，避免在強風或濕岩上走近邊緣。",
+    "lodging": "若還要去福隆或卯澳，可住福隆；住瑞芳適合把鼻頭、龍洞排在同一條濱海路上。",
+    "fee": "公開步道與收費的水域活動各自安排。",
+    "rating": {
+      "score": 4.6,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/403141",
+      "map": "https://www.google.com/maps?cid=1307407606768231313",
+      "checked": "2026-12-08"
+    }
+  },
+  "maoao-fishing-village": {
+    "precautions": "石屋和庭院多有居民使用，沿公用巷道看外觀；港邊留出作業空間。",
+    "lodging": "福隆適合串燈塔與卯澳，清晨漁村散步則可找卯澳周邊住宿並先安排回程。",
+    "fee": "公開巷道可步行，餐飲消費及遊程各自計價。",
+    "hours": "白天沿公共巷道及港邊開放範圍走，店家各有時間。"
+  },
+  "shiding-old-street": {
+    "precautions": "跨溪看吊腳樓選行人空間，巷道窄處把通道留給居民。",
+    "lodging": "可住臺北市區、由木柵一側往返；想早走外按古道可在石碇一帶找住宿。",
+    "fee": "公共街道可步行，店家或體驗各自計價。",
+    "rating": {
+      "score": 4.0,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/109630",
+      "map": "https://www.google.com/maps?cid=974149207520140481",
+      "checked": "2026-12-08"
+    }
+  },
+  "danlan-bridge": {
+    "precautions": "出發先查橋面通行及天候，騎行和拍照留意窄橋使用；雨後避免下溪床。",
+    "lodging": "住石碇可和老街同排；由臺北來則留出回木柵的班次。",
+    "fee": "橋面與開放古道路段可步行，交通與停車另外安排。",
+    "rating": {
+      "score": 4.1,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/302763",
+      "map": "https://www.google.com/maps?cid=17879405885462682448",
+      "checked": "2026-12-08"
+    }
+  },
+  "shiding-thousand-island-lake": {
+    "precautions": "環水庫道路窄，停在允許的位置再步行。避開私人茶園和集水區管制標示。",
+    "lodging": "住石碇或坪林適合隔天一早看水庫；臺北當日來回時先留山路與停靠時間。",
+    "fee": "公共觀景處與茶園的消費或導覽分開。"
+  },
+  "shifen-old-street": {
+    "precautions": "沿公開街巷走，跨越鐵道依現場指引；先把回瀑布或回車站的時間留好。",
+    "lodging": "住十分可先看清早老街與列車；住瑞芳有較完整的鐵路轉乘選擇。",
+    "fee": "公共街巷可直接步行；飲食、天燈及體驗由店家定價。",
+    "image": "/images/nearby/shifen-old-street.webp",
+    "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/110037",
+    "photoCredit": "新北市觀光旅遊網",
+    "photoCaption": "平溪線列車通過十分老街",
+    "rating": {
+      "score": 4.2,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110037",
+      "map": "https://www.google.com/maps?cid=17788871358297568190",
+      "checked": "2026-12-08"
+    }
+  },
+  "shifen-sky-lantern": {
+    "precautions": "把寫燈、集合到施放分開安排，依店家指示進入允許範圍；列車進站時讓開通道。",
+    "lodging": "若將體驗排在行程最後，可住十分或先查返回瑞芳的班次。",
+    "fee": "天燈由店家依款式和內容收費，購買前先問總價與集合點。",
+    "hours": "體驗時段按各店家與當日施放規則安排。",
+    "image": "/images/nearby/shifen-sky-lantern.webp",
+    "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/110037",
+    "photoCredit": "新北市觀光旅遊網",
+    "photoCaption": "2025平溪天燈節-十分場"
+  },
+  "shifen-station": {
+    "precautions": "離開月台走正式出口；手提行李先確認要逛老街或直接走瀑布區。",
+    "lodging": "住十分可把老街排在散步時段；需接九份或東北角可住瑞芳車站附近。",
+    "fee": "搭車按臺鐵票價，站外老街可直接步行。",
+    "hours": "依臺鐵十分站當日班次安排進出。",
+    "image": "/images/nearby/shifen-station.webp",
+    "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/110699",
+    "photoCredit": "新北市觀光旅遊網",
+    "photoCaption": "十分車站站體火車",
+    "rating": {
+      "score": 4.2,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110699",
+      "map": "https://www.google.com/maps?cid=8660212055159468226",
+      "checked": "2026-12-08"
+    }
+  },
+  "jingan-bridge": {
+    "precautions": "橋面有人通行時從橋頭拍，勿在中央架腳架；遇封橋就先逛車站旁老街。",
+    "lodging": "住十分可把吊橋排在短程散步；從瑞芳出發可搭同一趟列車安排車站、老街與吊橋。",
+    "fee": "從公開橋面走訪，周邊體驗另外付費。",
+    "hours": "安排白天到橋頭，通行依橋口公告。",
+    "image": "/images/nearby/jingan-bridge.webp",
+    "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/110039",
+    "photoCredit": "新北市觀光旅遊網",
+    "photoCaption": "靜安吊橋"
+  },
+  "yanjingdong-waterfall": {
+    "precautions": "站在觀瀑吊橋看兩處岩凹，勿為取景往下切河床；雨後按開放步道走。",
+    "lodging": "住十分可將遊客中心、眼鏡洞和主瀑布合排；搭車旅客可住瑞芳後轉乘。",
+    "fee": "十分瀑布公園免費入園，停車與交通另計。",
+    "hours": "依十分瀑布公園開放與步道通行公告。",
+    "image": "/images/nearby/yanjingdong-waterfall.webp",
+    "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/109612",
+    "photoCredit": "新北市觀光旅遊網",
+    "photoCaption": "眼鏡洞瀑布"
+  },
+  "siguantan-potholes": {
+    "precautions": "從橋上辨認壺穴圓邊與主河道，勿下河床；水位高時改在橋上看河流地形。",
+    "lodging": "住十分便於清早從遊客中心起走；住瑞芳則先抓進平溪線班次。",
+    "fee": "接在十分瀑布公園免費步行路線，停車另計。",
+    "hours": "依十分瀑布公園開放與吊橋通行公告。",
+    "image": "/images/nearby/siguantan-potholes.webp",
+    "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/109612",
+    "photoCredit": "新北市觀光旅遊網",
+    "photoCaption": "四廣潭壺穴地質景觀"
+  },
+  "wanggu-waterfall": {
+    "precautions": "進步道前先查返程列車；濕滑時從開放觀景處折返，勿下瀑潭。",
+    "lodging": "住平溪、十分可分兩段看瀑布；住瑞芳就先抓平溪線回程班次。",
+    "fee": "以開放公共步道觀瀑，搭火車另購車票。",
+    "hours": "安排白天健行，依望古步道口公告進出。",
+    "image": "/images/nearby/wanggu-waterfall.webp",
+    "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/302751",
+    "photoCredit": "新北市觀光旅遊網",
+    "photoCaption": "望古瀑布"
+  },
+  "lingjiao-waterfall": {
+    "precautions": "在開放步道上看水幕與岩壁，不跳水或下潭；降雨時保留車站和聚落作替代。",
+    "lodging": "住平溪可把嶺腳排成早上的短段；若還想逛九份，瑞芳比較方便轉乘。",
+    "fee": "以開放步行動線看瀑布，交通另計。",
+    "hours": "安排白天抵達，循溪谷開放動線活動。",
+    "image": "/images/nearby/lingjiao-waterfall.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:2020_Lingjiao_Waterfall.jpg",
+    "photoCredit": "Taiwankengo／Wikimedia Commons",
+    "photoCaption": "嶺腳瀑布"
+  },
+  "pingxi-old-street": {
+    "precautions": "由車站走下街道時留意坡度，回程給上坡與進站多留幾分鐘。",
+    "lodging": "住平溪可把平溪街、嶺腳與菁桐分兩段走；住瑞芳則先排往返平溪線班次。",
+    "fee": "公共老街可步行，餐飲與天燈體驗由各店家收費。",
+    "image": "/images/nearby/pingxi-old-street.webp",
+    "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/110030",
+    "photoCredit": "新北市觀光旅遊網",
+    "photoCaption": "平溪老街",
+    "rating": {
+      "score": 4.1,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110030",
+      "map": "https://www.google.com/maps?cid=8264331728698972676",
+      "checked": "2026-12-08"
+    }
+  },
+  "jingtong-old-street": {
+    "precautions": "木造站房與街邊礦業故事適合走路看，雨天留意坡道與濕階。",
+    "lodging": "住菁桐或平溪可在遊客多之前先走老街；回瑞芳前查菁桐發車時間。",
+    "fee": "老街可步行，車票、展館與體驗各自計價。",
+    "image": "/images/nearby/jingtong-old-street.webp",
+    "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/110043",
+    "photoCredit": "新北市觀光旅遊網",
+    "photoCaption": "菁桐老街",
+    "rating": {
+      "score": 4.2,
+      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110043",
+      "map": "https://www.google.com/maps?cid=17117438130289896270",
+      "checked": "2026-12-08"
+    }
+  }
+}

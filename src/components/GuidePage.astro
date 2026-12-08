@@ -6,6 +6,11 @@ import type { GuidePageData } from '../data/guides';
 
 const { guide } = Astro.props as { guide: GuidePageData };
 const place = guide.place ?? existingPlaceBySlug.get(guide.slug);
+const faqs = place ? [
+  ...guide.faqs,
+  { q: `走訪${place.name}要留意什麼？`, a: place.precautions },
+  { q: `想把${place.name}排在早上，適合住哪一帶？`, a: place.lodging },
+] : guide.faqs;
 const absoluteUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 const breadcrumbs = [
   { name: '首頁', item: 'https://shifenwaterfall.com/' },
@@ -44,11 +49,11 @@ const webpageSchema = {
   },
   inLanguage: 'zh-Hant-TW',
 };
-const faqSchema = guide.faqs.length
+const faqSchema = faqs.length
   ? {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
-      mainEntity: guide.faqs.map((faq) => ({
+      mainEntity: faqs.map((faq) => ({
         '@type': 'Question',
         name: faq.q,
         acceptedAnswer: { '@type': 'Answer', text: faq.a },
@@ -82,9 +87,13 @@ const faqSchema = guide.faqs.length
       <p class="mt-6 max-w-3xl text-lg text-white/88">{guide.intro}</p>
 
       {place && (
-        <a href={place.map} class="mt-5 inline-block font-semibold text-[#9dd8c8] underline underline-offset-4">
-          在 Google Maps 查看{place.name}
-        </a>
+        <div class="mt-5 space-y-3 text-white/88">
+          <p><strong>開放時間</strong>　{place.hours}</p>
+          <div class="flex flex-wrap gap-x-5 gap-y-2">
+            <a href={place.map} class="font-semibold text-[#9dd8c8] underline underline-offset-4">在 Google Maps 查看{place.name}</a>
+            <a href="#visitor-reviews" class="font-semibold text-[#9dd8c8] underline underline-offset-4">{place.rating ? `Google 評價 ${place.rating.score.toFixed(1)} / 5` : '遊客評價'}</a>
+          </div>
+        </div>
       )}
 
       <div class="mt-8 grid gap-4 lg:grid-cols-[1.25fr_.75fr]">
@@ -96,7 +105,7 @@ const faqSchema = guide.faqs.length
         <div class="rounded-[1.75rem] border border-white/16 bg-white/8 p-6 backdrop-blur">
           <p class="text-sm font-semibold tracking-wide text-[#9dd8c8]">更新日期</p>
           <p class="mt-3 text-2xl font-bold">{guide.updated}</p>
-          <p class="mt-4 text-white/80">本站是獨立旅客指南，實際開放、營運與店家資訊仍以官方或現場為準。</p>
+          {!place && <p class="mt-4 text-white/80">本站是獨立旅客指南，實際開放、營運與店家資訊仍以官方或現場為準。</p>}
         </div>
       </div>
     </div>
@@ -104,7 +113,7 @@ const faqSchema = guide.faqs.length
 
   {place && <PlaceVisit place={place} />}
 
-  <section class="border-b bg-white">
+  {!guide.place && <section class="border-b bg-white">
     <div class="container grid gap-4 py-8 md:grid-cols-3">
       {guide.facts.map((fact) => (
         <article class="card p-6">
@@ -114,11 +123,11 @@ const faqSchema = guide.faqs.length
         </article>
       ))}
     </div>
-  </section>
+  </section>}
 
   <section class="section">
-    <div class="container grid gap-10 lg:grid-cols-[1.15fr_.85fr]">
-      <div class="space-y-6">
+    <div class:list={['container grid gap-10', !guide.place && 'lg:grid-cols-[1.15fr_.85fr]']}>
+      {!guide.place && <div class="space-y-6">
         {guide.sections.map((section, index) => (
           <article class="card p-7 sm:p-8">
             <p class="section-kicker">重點 {index + 1}</p>
@@ -142,7 +151,7 @@ const faqSchema = guide.faqs.length
             )}
           </article>
         ))}
-      </div>
+      </div>}
 
       <aside class="space-y-6">
         <section class="card p-7">
@@ -179,24 +188,12 @@ const faqSchema = guide.faqs.length
     </div>
   </section>
 
-  {place && (
-    <section class="section">
-      <div class="container">
-        <div class="card p-7">
-          <h2 class="section-title">交通指南與遊客評價</h2>
-          <p class="section-copy">從{place.entry}安排最後一段路。</p>
-          <a href={place.map} class="mt-4 inline-block font-semibold underline">導航與查看{place.name}的最新評價</a>
-        </div>
-      </div>
-    </section>
-  )}
-
   <section class="section mist-bg">
     <div class="container max-w-4xl">
       <p class="section-kicker">常見問題</p>
       <h2 class="section-title">出發前最常卡住的地方</h2>
       <div class="mt-8 space-y-4">
-        {guide.faqs.map((faq) => (
+        {faqs.map((faq) => (
           <details class="card p-6">
             <summary class="cursor-pointer font-bold text-[#0d2b26]">{faq.q}</summary>
             <p class="mt-4 text-[#40504c]">{faq.a}</p>

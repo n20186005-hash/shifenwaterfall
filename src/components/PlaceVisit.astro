@@ -1,39 +1,124 @@
 ---
 import type { PlaceDetails } from '../data/nearby';
 const { place } = Astro.props as { place: PlaceDetails };
+const locality = `新北市${place.district}區`;
+const address = place.address ?? `${locality} · ${place.entry}`;
+const facts = [
+  ['景點名稱', place.name],
+  ['景點類型', place.kind],
+  ['所在地區', locality],
+  ['地址或導航位置', address],
+  ['抵達入口', place.entry],
+  ['建議停留', place.stay],
+  ...(place.lat !== undefined && place.lon !== undefined
+    ? [['景點座標', `${place.lat}, ${place.lon}`]]
+    : []),
+];
 ---
 <section class="section mist-bg">
   <div class="container grid gap-6 lg:grid-cols-2">
-    <article class="card p-7">
-      <h2 class="section-title">關於{place.name}</h2>
-      {place.manager && (
-        <div class="mt-4">
-          <h3 class="font-semibold text-[#0d2b26]">管理與營運</h3>
-          <p class="mt-2 text-[#40504c]">{place.manager}</p>
-          {place.managerSource && <a class="mt-2 inline-block text-sm font-semibold underline" href={place.managerSource}>查閱管理或營運資料</a>}
-        </div>
-      )}
-      {place.about && <p class="section-copy">{place.about}</p>}
-      <dl class="mt-5 space-y-3 text-[#40504c]">
-        <div><dt class="font-semibold">所在地區</dt><dd>新北市{place.district}區</dd></div>
-        <div><dt class="font-semibold">抵達位置</dt><dd>{place.entry}</dd></div>
-        {place.address && <div><dt class="font-semibold">地址</dt><dd>{place.address}</dd></div>}
-        {place.lat !== undefined && place.lon !== undefined && (
-          <div><dt class="font-semibold">景點座標</dt><dd>{place.lat}, {place.lon}</dd></div>
+    <div class="space-y-6">
+      <article class="card p-7">
+        <h2 class="section-title">探索{place.name}</h2>
+        <h3 class="mt-5 font-semibold">遊覽建議</h3>
+        <p class="mt-2 text-[#40504c]">{place.advice}</p>
+        <h3 class="mt-5 font-semibold">景區特色</h3>
+        <p class="mt-2 text-[#40504c]">{place.observation}</p>
+      </article>
+      <article class="card p-7">
+        <h2 class="section-title">關於{place.name}</h2>
+        <p class="section-copy">{place.about}</p>
+        {place.manager && (
+          <div class="mt-4">
+            <h3 class="font-semibold text-[#0d2b26]">管理與營運</h3>
+            <p class="mt-2 text-[#40504c]">{place.manager}</p>
+            {place.managerSource && <a class="mt-2 inline-block text-sm font-semibold underline" href={place.managerSource}>查閱管理或營運資料</a>}
+          </div>
         )}
-        {place.hours && <div><dt class="font-semibold">開放時間</dt><dd>{place.hours}</dd></div>}
-        {place.fee && <div><dt class="font-semibold">門票與體驗費用</dt><dd>{place.fee}</dd></div>}
-      </dl>
-      {place.transport && <p class="section-copy"><strong>交通方式</strong>　{place.transport}</p>}
-      {place.source && <a class="mt-5 inline-block font-semibold underline" href={place.source}>查詢開放公告與參觀資訊</a>}
-    </article>
+      </article>
+    </div>
     {place.image && (
-      <figure class="card overflow-hidden">
-        <img src={place.image} width="960" height="720" alt={place.name} class="aspect-[4/3] w-full object-cover" loading="lazy" decoding="async" />
+      <figure class="card self-start overflow-hidden">
+        <img src={place.image} width="960" height="720" alt={place.photoCaption ?? place.name} class="aspect-[4/3] w-full object-cover" loading="lazy" decoding="async" />
         <figcaption class="px-5 py-3 text-sm text-[#40504c]">
-          {place.name} · <a class="underline" href={place.source}>照片來源：新北市觀光旅遊網</a>
+          {place.photoCaption ?? place.name} · <a class="underline" href={place.photoSource ?? place.source}>照片來源：{place.photoCredit ?? '新北市觀光旅遊網'}</a>
         </figcaption>
       </figure>
     )}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container space-y-5">
+    <article class="card p-7">
+      <h2 class="section-title" id="basic-info">基礎資訊</h2>
+      <table class="mt-4 w-full text-left text-[#40504c]" aria-labelledby="basic-info">
+        <tbody>
+          {facts.map(([label, value]) => (
+            <tr class="border-b border-[#dce9e4] last:border-0">
+              <th scope="row" class="w-2/5 py-3 pr-4 align-top font-semibold text-[#0d2b26] sm:w-1/4">{label}</th>
+              <td class="py-3">{value}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </article>
+    <div class="grid gap-5 md:grid-cols-2">
+      <article class="card p-7" id="opening-hours">
+        <h2 class="section-title">開放時間</h2>
+        <p class="section-copy">{place.hours}</p>
+        {place.source && <a class="mt-3 inline-block font-semibold underline" href={place.managerSource ?? place.source}>查看開放與通行公告</a>}
+      </article>
+      <article class="card p-7">
+        <h2 class="section-title">門票與費用</h2>
+        <p class="section-copy">{place.fee}</p>
+      </article>
+    </div>
+    <article class="card p-7">
+      <h2 class="section-title">交通方式</h2>
+      <p class="section-copy">{place.transport}</p>
+    </article>
+    <article class="card p-7">
+      <h2 class="section-title">發現{place.name}的魅力</h2>
+      <h3 class="mt-4 font-semibold">歷史、地景與在地生活</h3>
+      <p class="mt-2 text-[#40504c]">{place.about}</p>
+      <h3 class="mt-4 font-semibold">現場觀察</h3>
+      <p class="mt-2 text-[#40504c]">{place.observation}</p>
+    </article>
+    <article class="card p-7">
+      <h2 class="section-title">遊覽路線</h2>
+      <ol class="mt-5 list-decimal space-y-2 pl-6 text-[#40504c]">
+        {place.steps.map((step) => <li>{step}</li>)}
+      </ol>
+    </article>
+    <article class="card p-7">
+      <h2 class="section-title">遊覽須知</h2>
+      <p class="section-copy">{place.precautions}</p>
+    </article>
+    <article class="card p-7">
+      <h2 class="section-title">拍照機位</h2>
+      <ul class="mt-4 list-disc space-y-2 pl-5 text-[#40504c]">
+        {place.photoSpots.map((tip) => <li>{tip}</li>)}
+      </ul>
+    </article>
+    <article class="card p-7">
+      <h2 class="section-title">住宿建議</h2>
+      <p class="section-copy">{place.lodging}</p>
+    </article>
+    <article class="card p-7" id="visitor-reviews">
+      <h2 class="section-title">遊客評價</h2>
+      {place.rating && (
+        <p class="section-copy">
+          Google 評價 {place.rating.score.toFixed(1)} / 5 ·
+          <a href={place.rating.source} class="underline">新北市觀光旅遊網</a> · {place.rating.checked} 查閱
+        </p>
+      )}
+      <a href={place.rating?.map ?? place.map} class="mt-4 inline-block font-semibold underline">查看{place.name}的 Google Maps 評價</a>
+    </article>
+    <article class="card p-7">
+      <h2 class="section-title">交通指南</h2>
+      <p class="section-copy">{address}，由{place.entry}開始走訪。</p>
+      <a href={place.map} class="mt-4 inline-block font-semibold underline">導航到{place.name}</a>
+    </article>
   </div>
 </section>
