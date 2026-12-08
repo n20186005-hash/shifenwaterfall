@@ -1,0 +1,29 @@
+---
+import type { PlaceDetails } from '../data/nearby';
+const { place } = Astro.props as { place: PlaceDetails };
+---
+<section class="section mist-bg">
+  <div class="container grid gap-6 lg:grid-cols-2">
+    <article class="card p-7">
+      <h2 class="section-title">關於{place.name}</h2>
+      {place.manager && <p class="section-copy">{place.manager}</p>}
+      <dl class="mt-5 space-y-3 text-[#40504c]">
+        <div><dt class="font-semibold">所在地區</dt><dd>新北市{place.district}區</dd></div>
+        <div><dt class="font-semibold">抵達位置</dt><dd>{place.entry}</dd></div>
+        {place.address && <div><dt class="font-semibold">地址</dt><dd>{place.address}</dd></div>}
+        {place.hours && <div><dt class="font-semibold">開放時間</dt><dd>{place.hours}</dd></div>}
+        {place.fee && <div><dt class="font-semibold">門票與體驗費用</dt><dd>{place.fee}</dd></div>}
+      </dl>
+      {place.transport && <p class="section-copy"><strong>交通方式</strong>　{place.transport}</p>}
+      {place.source && <a class="mt-5 inline-block font-semibold underline" href={place.source}>查詢開放公告與參觀資訊</a>}
+    </article>
+    {place.image && (
+      <figure class="card overflow-hidden">
+        <img src={place.image} width="960" height="720" alt={place.name} class="aspect-[4/3] w-full object-cover" loading="lazy" decoding="async" />
+        <figcaption class="px-5 py-3 text-sm text-[#40504c]">
+          {place.name} · <a class="underline" href={place.source}>照片來源：新北市觀光旅遊網</a>
+        </figcaption>
+      </figure>
+    )}
+  </div>
+</section>

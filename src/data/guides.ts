@@ -1,3 +1,5 @@
+import { nearbyGuides, type PlaceDetails } from './nearby';
+
 export interface GuideFact {
   label: string;
   value: string;
@@ -8,6 +10,7 @@ export interface GuideSection {
   title: string;
   paragraphs: string[];
   bullets?: string[];
+  steps?: string[];
 }
 
 export interface GuideFaq {
@@ -36,6 +39,7 @@ export interface GuideCategory {
 export interface GuidePageData {
   slug: string;
   sectionLabel: string;
+  place?: PlaceDetails;
   title: string;
   description: string;
   h1: string;
@@ -610,7 +614,7 @@ export const guides: GuidePageData[] = [
     sources: [
       { label: '新北旅客：十分瀑布公園', href: officialAttraction },
       { label: '交通部觀光署：十分風景特定區', href: tourismPortal },
-      { label: 'Google Maps：Shifen Waterfall', href: mapsUrl },
+      { label: '主景點參考：十分瀑布地圖', href: mapsUrl },
     ],
   },
   {
@@ -1345,7 +1349,7 @@ export const guides: GuidePageData[] = [
     sources: [
       { label: '臺鐵時刻與公告', href: railPortal },
       { label: '新北旅客：十分瀑布公園', href: officialAttraction },
-      { label: 'Google Maps：Shifen Waterfall', href: mapsUrl },
+      { label: '主景點參考：十分瀑布地圖', href: mapsUrl },
     ],
   },
   {
@@ -1423,7 +1427,7 @@ export const guides: GuidePageData[] = [
     sources: [
       { label: '新北旅客：十分瀑布公園', href: officialAttraction },
       { label: '交通部觀光署：十分風景特定區', href: tourismPortal },
-      { label: 'Google Maps：Shifen Waterfall', href: mapsUrl },
+      { label: '主景點參考：十分瀑布地圖', href: mapsUrl },
     ],
   },
   {
@@ -1501,7 +1505,7 @@ export const guides: GuidePageData[] = [
     sources: [
       { label: '新北旅客：十分瀑布公園', href: officialAttraction },
       { label: '交通部觀光署：十分風景特定區', href: tourismPortal },
-      { label: 'Google Maps：Shifen Waterfall', href: mapsUrl },
+      { label: '主景點參考：十分瀑布地圖', href: mapsUrl },
     ],
   },
   {
@@ -1655,7 +1659,7 @@ export const guides: GuidePageData[] = [
     sources: [
       { label: '新北旅客：十分瀑布公園', href: officialAttraction },
       { label: '臺鐵時刻與公告', href: railPortal },
-      { label: 'Google Maps：Shifen Waterfall', href: mapsUrl },
+      { label: '主景點參考：十分瀑布地圖', href: mapsUrl },
     ],
   },
   {
@@ -3576,6 +3580,7 @@ export const guides: GuidePageData[] = [
       { label: '新北旅客：十分瀑布公園', href: officialAttraction },
     ],
   },
+  ...nearbyGuides,
 ];
 
 export const guideMap = new Map(guides.map((guide) => [guide.slug, guide]));
@@ -3596,8 +3601,8 @@ export const guideCategories: GuideCategory[] = [
   {
     slug: 'nearby',
     label: '周邊探索',
-    title: '十分老街與周邊探索指南',
-    description: '整理老街、天燈、車站與瀑布之間的關係，幫你把順遊路線排得更自然。',
+    title: '十分瀑布周邊景點指南',
+    description: '從十分與平溪線出發，找瑞芳礦業山城、雙溪老街、東北角海岸與石碇的景點。每篇收錄入口、交通與探訪重點。',
   },
   {
     slug: 'food',

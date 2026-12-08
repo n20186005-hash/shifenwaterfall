@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import cloudflare from '@astrojs/cloudflare';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
+import nearbyPlaces from './src/data/nearby-places.json' with { type: 'json' };
 
 // 正式網域只在此處設定。已確定為 shifenwaterfall.com，並啟用 sitemap 整合。
 const site = 'https://shifenwaterfall.com';
@@ -12,6 +13,7 @@ const customGuideIndexPages = [
   `${site}/nearby/`,
   `${site}/food/`,
   `${site}/itineraries/`,
+  ...nearbyPlaces.map(({ slug }) => `${site}/nearby/${slug}/`),
 ];
 
 export default defineConfig({

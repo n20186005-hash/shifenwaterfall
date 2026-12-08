@@ -1,11 +1,15 @@
 ---
+import PlaceVisit from './PlaceVisit.astro';
+import { existingPlaceBySlug } from '../data/nearby';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import type { GuidePageData } from '../data/guides';
 
 const { guide } = Astro.props as { guide: GuidePageData };
+const place = guide.place ?? existingPlaceBySlug.get(guide.slug);
 const absoluteUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 const breadcrumbs = [
   { name: '首頁', item: 'https://shifenwaterfall.com/' },
+  ...(place ? [{ name: '周邊遊覽', item: 'https://shifenwaterfall.com/nearby/' }] : []),
   { name: guide.h1, item: absoluteUrl ?? `https://shifenwaterfall.com/${guide.slug}/` },
 ];
 const breadcrumbSchema = {
@@ -25,7 +29,14 @@ const webpageSchema = {
   url: absoluteUrl,
   description: guide.description,
   dateModified: guide.updated,
-  about: {
+  about: place ? {
+    '@type': 'TouristAttraction',
+    name: place.name,
+    hasMap: place.map,
+    ...(place.lat !== undefined && place.lon !== undefined && {
+      geo: { '@type': 'GeoCoordinates', latitude: place.lat, longitude: place.lon },
+    }),
+  } : {
     '@type': 'TouristAttraction',
     name: '十分瀑布',
     alternateName: 'Shifen Waterfall',
@@ -58,11 +69,23 @@ const faqSchema = guide.faqs.length
       <nav aria-label="麵包屑" class="text-sm text-white/70">
         <a href="/" class="hover:text-white">首頁</a>
         <span class="px-2">/</span>
+        {place && (
+          <>
+            <a href="/nearby/" class="hover:text-white">周邊遊覽</a>
+            <span class="px-2">/</span>
+          </>
+        )}
         <span>{guide.h1}</span>
       </nav>
       <p class="section-kicker !mt-6 !text-[#9dd8c8]">{guide.sectionLabel}</p>
       <h1 class="mt-4 max-w-4xl font-serif text-4xl font-bold leading-tight sm:text-6xl">{guide.h1}</h1>
       <p class="mt-6 max-w-3xl text-lg text-white/88">{guide.intro}</p>
+
+      {place && (
+        <a href={place.map} class="mt-5 inline-block font-semibold text-[#9dd8c8] underline underline-offset-4">
+          在 Google Maps 查看{place.name}
+        </a>
+      )}
 
       <div class="mt-8 grid gap-4 lg:grid-cols-[1.25fr_.75fr]">
         <div class="rounded-[1.75rem] border border-white/16 bg-white/8 p-6 backdrop-blur">
@@ -78,6 +101,8 @@ const faqSchema = guide.faqs.length
       </div>
     </div>
   </section>
+
+  {place && <PlaceVisit place={place} />}
 
   <section class="border-b bg-white">
     <div class="container grid gap-4 py-8 md:grid-cols-3">
@@ -103,6 +128,11 @@ const faqSchema = guide.faqs.length
                 <p>{paragraph}</p>
               ))}
             </div>
+            {section.steps && (
+              <ol class="mt-5 list-decimal space-y-2 pl-5 text-[#40504c]">
+                {section.steps.map((step) => <li>{step}</li>)}
+              </ol>
+            )}
             {section.bullets && (
               <ul class="mt-5 list-disc space-y-2 pl-5 text-[#40504c]">
                 {section.bullets.map((bullet) => (
@@ -148,6 +178,18 @@ const faqSchema = guide.faqs.length
       </aside>
     </div>
   </section>
+
+  {place && (
+    <section class="section">
+      <div class="container">
+        <div class="card p-7">
+          <h2 class="section-title">交通指南與遊客評價</h2>
+          <p class="section-copy">從{place.entry}安排最後一段路。</p>
+          <a href={place.map} class="mt-4 inline-block font-semibold underline">導航與查看{place.name}的最新評價</a>
+        </div>
+      </div>
+    </section>
+  )}
 
   <section class="section mist-bg">
     <div class="container max-w-4xl">
