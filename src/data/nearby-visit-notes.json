@@ -6,10 +6,11 @@
     "hours": "以臺鐵班次安排進出站，站外街區可另行散步。",
     "rating": {
       "score": 4.3,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110042",
-      "sourceLabel": "新北市觀光旅遊網",
+      "source": "https://www.google.com/maps?cid=1512093383638574895",
+      "sourceLabel": "Google Maps",
       "map": "https://www.google.com/maps?cid=1512093383638574895",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 835
     }
   },
   "jingtong-sky-lantern-pavilion": {
@@ -95,11 +96,13 @@
     "lodging": "住瑞芳可用鐵路接三貂嶺；想把九份與瀑布拆兩天，也可住九份後預留接駁。",
     "fee": "沿開放的公眾步道健行；生態隧道是另一項遊覽，依其預約規則安排。",
     "rating": {
-      "score": 4.4,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/302768",
-      "sourceLabel": "新北市觀光旅遊網",
-      "map": "https://www.google.com/maps?cid=4039129489714711726",
-      "checked": "2026-12-08"
+      "score": 4.5,
+      "source": "https://www.google.com/maps?cid=14570966505659746149",
+      "sourceLabel": "Google Maps",
+      "map": "https://www.google.com/maps?cid=14570966505659746149",
+      "checked": "2026-12-08",
+      "count": 3342,
+      "placeLabel": "三貂嶺步道"
     }
   },
   "jiufen-old-street": {
@@ -133,10 +136,11 @@
     "fee": "入館票務向九份金礦博物館查詢；金瓜石黃金博物館的票務各自計算。",
     "rating": {
       "score": 4.3,
-      "source": "https://www.google.com.sg/maps/place/Jiufen%2BGoldore%2BMuseum/%4025.1079425%2C121.8401154%2C17z/data%3D%214m5%213m4%211s0x345d453d901a0177%3A0x9f4eb8247bd2ceb8%218m2%213d25.1079377%214d121.8423041?shorturl=1",
+      "source": "https://www.google.com/maps?cid=11479314967049719480",
       "sourceLabel": "Google Maps",
       "map": "https://www.google.com/maps?cid=11479314967049719480",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 1271
     }
   },
   "houtong-cat-village": {
@@ -158,11 +162,12 @@
     "lodging": "以瑞芳為住宿點便於搭車到猴硐；若還要逛九份，可在第二天另由瑞芳接公車。",
     "fee": "展覽與團體導覽安排請向文史館詢問。",
     "rating": {
-      "score": 4.6,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/403575",
-      "sourceLabel": "新北市觀光旅遊網",
+      "score": 4.7,
+      "source": "https://www.google.com/maps?cid=15114346151107187083",
+      "sourceLabel": "Google Maps",
       "map": "https://www.google.com/maps?cid=15114346151107187083",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 965
     }
   },
   "gold-museum": {
@@ -180,7 +185,15 @@
   "quanjitang-temple": {
     "precautions": "廟內參拜區讓香客先行，室內攝影依廟方指引，走茶壺山另備飲水。",
     "lodging": "住金瓜石可將勸濟堂排在早上；住九份的旅客先排到祈堂路的交通。",
-    "fee": "公開參拜與廟方服務分開安排，供品與香油依個人需要。"
+    "fee": "公開參拜與廟方服務分開安排，供品與香油依個人需要。",
+    "rating": {
+      "score": 4.5,
+      "source": "https://www.google.com/maps?cid=14919315097470061147",
+      "sourceLabel": "Google Maps",
+      "map": "https://www.google.com/maps?cid=14919315097470061147",
+      "checked": "2026-12-08",
+      "count": 983
+    }
   },
   "teapot-mountain-trail": {
     "precautions": "有強風、雨勢或岩面濕滑時從寬敞路段折返；把攀岩段和一般稜線散步分開規劃。",
@@ -200,11 +213,12 @@
     "lodging": "金瓜石適合安排清早看山海，夜遊九份的旅客則可住九份再轉來勸濟堂。",
     "fee": "做開放步道短停即可，停車依場地公告。",
     "rating": {
-      "score": 4.5,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/402695",
-      "sourceLabel": "新北市觀光旅遊網",
+      "score": 4.6,
+      "source": "https://www.google.com/maps?cid=17924201440793091998",
+      "sourceLabel": "Google Maps",
       "map": "https://www.google.com/maps?cid=17924201440793091998",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 1056
     }
   },
   "golden-waterfall": {
@@ -239,11 +253,12 @@
     "fee": "公開港邊步行與船班、海釣、餐飲各自安排。",
     "hours": "白天在公開港邊散步；出海與餐飲按各業者時段。",
     "rating": {
-      "score": 4.2,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110001",
-      "sourceLabel": "新北市觀光旅遊網",
+      "score": 4.3,
+      "source": "https://www.google.com/maps?cid=12601031159636703060",
+      "sourceLabel": "Google Maps",
       "map": "https://www.google.com/maps?cid=12601031159636703060",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 556
     }
   },
   "shenao-rail-bike": {
@@ -331,10 +346,11 @@
     "fee": "海水浴場採售票入場，沙雕活動及房客入場細則查福容大飯店福隆公告。",
     "rating": {
       "score": 4.2,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/109679",
-      "sourceLabel": "新北市觀光旅遊網",
+      "source": "https://www.google.com/maps?cid=16234811525495568572",
+      "sourceLabel": "Google Maps",
       "map": "https://www.google.com/maps?cid=16234811525495568572",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 6970
     }
   },
   "old-caoling-tunnel": {
@@ -342,11 +358,12 @@
     "lodging": "住福隆可從北口租車、騎回原處還車；從宜蘭返回則可留意石城一側交通。",
     "fee": "隧道通行、租車及行程接駁各自安排，租車另向業者付費。",
     "rating": {
-      "score": 4.5,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110829",
-      "sourceLabel": "新北市觀光旅遊網",
+      "score": 4.6,
+      "source": "https://www.google.com/maps?cid=5383280566681987847",
+      "sourceLabel": "Google Maps",
       "map": "https://www.google.com/maps?cid=5383280566681987847",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 5997
     }
   },
   "sandiao-cape-lighthouse": {
@@ -379,7 +396,15 @@
     "precautions": "石屋和庭院多有居民使用，沿公用巷道看外觀；港邊留出作業空間。",
     "lodging": "福隆適合串燈塔與卯澳，清晨漁村散步則可找卯澳周邊住宿並先安排回程。",
     "fee": "公開巷道可步行，餐飲消費及遊程各自計價。",
-    "hours": "白天沿公共巷道及港邊開放範圍走，店家各有時間。"
+    "hours": "白天沿公共巷道及港邊開放範圍走，店家各有時間。",
+    "rating": {
+      "score": 4.5,
+      "source": "https://www.google.com/maps?cid=15229915466465257864",
+      "sourceLabel": "Google Maps",
+      "map": "https://www.google.com/maps?cid=15229915466465257864",
+      "checked": "2026-12-08",
+      "count": 38
+    }
   },
   "shiding-old-street": {
     "precautions": "跨溪看吊腳樓選行人空間，巷道窄處把通道留給居民。",
@@ -399,17 +424,27 @@
     "lodging": "住石碇可和老街同排；由臺北來則留出回木柵的班次。",
     "fee": "橋面與開放古道路段可步行，交通與停車另外安排。",
     "rating": {
-      "score": 4.1,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/302763",
-      "sourceLabel": "新北市觀光旅遊網",
+      "score": 4.2,
+      "source": "https://www.google.com/maps?cid=17879405885462682448",
+      "sourceLabel": "Google Maps",
       "map": "https://www.google.com/maps?cid=17879405885462682448",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 1172
     }
   },
   "shiding-thousand-island-lake": {
     "precautions": "環水庫道路窄，停在允許的位置再步行。避開私人茶園和集水區管制標示。",
     "lodging": "住石碇或坪林適合隔天一早看水庫；臺北當日來回時先留山路與停靠時間。",
-    "fee": "公共觀景處與茶園的消費或導覽分開。"
+    "fee": "公共觀景處與茶園的消費或導覽分開。",
+    "rating": {
+      "score": 4.4,
+      "source": "https://www.google.com/maps?cid=2759019460820100613",
+      "sourceLabel": "Google Maps",
+      "map": "https://www.google.com/maps?cid=2759019460820100613",
+      "checked": "2026-12-08",
+      "count": 59,
+      "placeLabel": "千島湖觀景台"
+    }
   },
   "shifen-old-street": {
     "precautions": "沿公開街巷走，跨越鐵道依現場指引；先把回瀑布或回車站的時間留好。",
@@ -448,11 +483,12 @@
     "photoCredit": "新北市觀光旅遊網",
     "photoCaption": "十分車站站體火車",
     "rating": {
-      "score": 4.2,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110699",
-      "sourceLabel": "新北市觀光旅遊網",
+      "score": 4.3,
+      "source": "https://www.google.com/maps?cid=8660212055159468226",
+      "sourceLabel": "Google Maps",
       "map": "https://www.google.com/maps?cid=8660212055159468226",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 1158
     }
   },
   "jingan-bridge": {
@@ -499,7 +535,16 @@
     "image": "/images/nearby/siguantan-potholes.webp",
     "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/109612",
     "photoCredit": "新北市觀光旅遊網",
-    "photoCaption": "四廣潭壺穴地質景觀"
+    "photoCaption": "四廣潭壺穴地質景觀",
+    "rating": {
+      "score": 3.9,
+      "source": "https://www.google.com/maps?cid=16379845084537073997",
+      "sourceLabel": "Google Maps",
+      "map": "https://www.google.com/maps?cid=16379845084537073997",
+      "checked": "2026-12-08",
+      "count": 73,
+      "placeLabel": "四廣潭"
+    }
   },
   "wanggu-waterfall": {
     "precautions": "進步道前先查返程列車；濕滑時從開放觀景處折返，勿下瀑潭。",
