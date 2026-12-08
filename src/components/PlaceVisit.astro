@@ -109,11 +109,13 @@ const facts = [
       <h2 class="section-title">遊客評價</h2>
       {place.rating && (
         <p class="section-copy">
-          Google 評價 {place.rating.score.toFixed(1)} / 5 ·
-          <a href={place.rating.source} class="underline">新北市觀光旅遊網</a> · {place.rating.checked} 查閱
+          {place.rating.placeLabel && `${place.rating.placeLabel} · `}
+          Google 評價 {place.rating.score.toFixed(1)} / 5
+          {place.rating.count !== undefined && `（${place.rating.count.toLocaleString('zh-TW')} 則評論）`} ·
+          <a href={place.rating.source} class="underline">{place.rating.sourceLabel ?? '新北市觀光旅遊網'}</a> · {place.rating.checked} 查閱
         </p>
       )}
-      <a href={place.rating?.map ?? place.map} class="mt-4 inline-block font-semibold underline">查看{place.name}的 Google Maps 評價</a>
+      <a href={place.rating?.map ?? place.map} class="mt-4 inline-block font-semibold underline">查看{place.rating?.placeLabel ?? place.name}的 Google Maps 評價</a>
     </article>
     <article class="card p-7">
       <h2 class="section-title">交通指南</h2>

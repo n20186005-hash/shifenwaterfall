@@ -10,6 +10,9 @@ const mapsFor = (query: string) =>
 
 interface PlaceRating {
   score: number;
+  count?: number;
+  sourceLabel?: string;
+  placeLabel?: string;
   source: string;
   map: string;
   checked: string;

@@ -91,7 +91,7 @@ const faqSchema = faqs.length
           <p><strong>開放時間</strong>　{place.hours}</p>
           <div class="flex flex-wrap gap-x-5 gap-y-2">
             <a href={place.map} class="font-semibold text-[#9dd8c8] underline underline-offset-4">在 Google Maps 查看{place.name}</a>
-            <a href="#visitor-reviews" class="font-semibold text-[#9dd8c8] underline underline-offset-4">{place.rating ? `Google 評價 ${place.rating.score.toFixed(1)} / 5` : '遊客評價'}</a>
+            <a href="#visitor-reviews" class="font-semibold text-[#9dd8c8] underline underline-offset-4">{place.rating ? `${place.rating.placeLabel ? place.rating.placeLabel + ' · ' : ''}Google 評價 ${place.rating.score.toFixed(1)} / 5` : '遊客評價'}</a>
           </div>
         </div>
       )}

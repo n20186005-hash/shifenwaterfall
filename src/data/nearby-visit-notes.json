@@ -7,6 +7,7 @@
     "rating": {
       "score": 4.3,
       "source": "https://newtaipei.travel/zh-tw/attractions/detail/110042",
+      "sourceLabel": "新北市觀光旅遊網",
       "map": "https://www.google.com/maps?cid=1512093383638574895",
       "checked": "2026-12-08"
     }
@@ -17,41 +18,77 @@
     "fee": "館內展演或祈福體驗的收費由場館現場提供。",
     "rating": {
       "score": 4.0,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/112529",
+      "source": "https://www.yozo-taiwan.net/%E8%8F%81%E6%A1%90%E5%A4%A9%E7%87%88%E9%A4%A8",
+      "sourceLabel": "遊走台灣轉載",
       "map": "https://www.google.com/maps?cid=5398177245507818019",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 489
     }
   },
   "jingtong-coal-memorial-park": {
     "precautions": "礦口只從開放路段觀察，雨後避開覆葉的階梯，不扶老舊設施。",
     "lodging": "以菁桐為上午第一站可搭配站房；住瑞芳便於搭鐵路進出平溪線。",
-    "fee": "公園散步與其他館舍的活動分開安排，進入相鄰展館按其票務規則。"
+    "fee": "公園散步與其他館舍的活動分開安排，進入相鄰展館按其票務規則。",
+    "rating": {
+      "score": 4.4,
+      "source": "https://localtaiwan.net/business/jing-tong-mei-kuang-ji-nian-gong-yuan-pingxi-new-taipei",
+      "sourceLabel": "Local Taiwan 轉載",
+      "map": "https://www.google.com/maps/search/?api=1&query=%E8%8F%81%E6%A1%90%E7%85%A4%E7%A4%A6%E7%B4%80%E5%BF%B5%E5%85%AC%E5%9C%92+%E6%96%B0%E5%8C%97%E5%B8%82+25.0248158%2C121.724462",
+      "checked": "2026-12-08",
+      "count": 218
+    }
   },
   "pingxi-station": {
     "precautions": "候車時留在月台安全線內，拍列車從站外的公開路徑取景。",
     "lodging": "早上想拍月台與老街，可住平溪周邊；若還要去九份，可住瑞芳轉車。",
-    "fee": "搭車按臺鐵票價，站前往老街的公開道路可直接步行。"
+    "fee": "搭車按臺鐵票價，站前往老街的公開道路可直接步行。",
+    "rating": {
+      "score": 4.2,
+      "source": "https://localtaiwan.net/business/ping-xi-pingxi-new-taipei",
+      "sourceLabel": "Local Taiwan 轉載",
+      "map": "https://www.google.com/maps?cid=6508704534039218615",
+      "checked": "2026-12-08",
+      "count": 518
+    }
   },
   "lingjiao-station": {
     "precautions": "月台和巷道空間窄，留出候車與住家出入口；前往瀑布沿公開步行動線。",
     "lodging": "可住平溪聚落，把嶺腳排在回程前一站；安排多條鐵路支線則以瑞芳轉乘較方便。",
     "fee": "搭火車另購臺鐵車票。",
-    "hours": "依臺鐵嶺腳站當日班次安排進出。"
+    "hours": "依臺鐵嶺腳站當日班次安排進出。",
+    "rating": {
+      "score": 4.3,
+      "source": "https://localtaiwan.net/business/ling-jiao-pingxi-new-taipei",
+      "sourceLabel": "Local Taiwan 轉載",
+      "map": "https://www.google.com/maps/search/?api=1&query=%E5%B6%BA%E8%85%B3%E8%BB%8A%E7%AB%99+%E6%96%B0%E5%8C%97%E5%B8%82+25.0300782%2C121.7481382",
+      "checked": "2026-12-08",
+      "count": 296
+    }
   },
   "new-pingxi-coal-museum": {
     "precautions": "需要搭礦車時先詢問報到與體驗時間，留意模擬坑道及軌道上的場館指引。",
     "lodging": "住十分附近可把園區留在第一站；住瑞芳就預留轉車及十分車站到園區的路程。",
     "rating": {
       "score": 4.2,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/402694",
+      "source": "https://www.yozo-taiwan.net/%E6%96%B0%E5%B9%B3%E6%BA%AA%E7%85%A4%E7%A4%A6%E5%8D%9A%E7%89%A9%E9%A4%A8",
+      "sourceLabel": "遊走台灣轉載",
       "map": "https://www.google.com/maps?cid=5407501047544994015",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 1078
     }
   },
   "wufenshan-trail": {
     "precautions": "稜線受風，雨後石階易滑；攜帶飲水，從同一合法入口折返，給返程多留一段時間。",
     "lodging": "住十分便於清早到礦區側登山口；只想用鐵路接駁可住瑞芳，再接十分。",
-    "fee": "安排公共步道路線即可，隔鄰煤礦博物園區的入館門票另外計算。"
+    "fee": "安排公共步道路線即可，隔鄰煤礦博物園區的入館門票另外計算。",
+    "rating": {
+      "score": 4.4,
+      "source": "https://www.yozo-taiwan.net/%E4%BA%94%E5%88%86%E5%B1%B1%E6%AD%A5%E9%81%93",
+      "sourceLabel": "遊走台灣轉載",
+      "map": "https://www.google.com/maps?cid=6425408313557138191",
+      "checked": "2026-12-08",
+      "count": 491
+    }
   },
   "sandiaoling-waterfall-trail": {
     "precautions": "從合谷觀景處評估腳力與路況，再決定是否進後段。雨天不要跨溪或抄近路。",
@@ -60,6 +97,7 @@
     "rating": {
       "score": 4.4,
       "source": "https://newtaipei.travel/zh-tw/attractions/detail/302768",
+      "sourceLabel": "新北市觀光旅遊網",
       "map": "https://www.google.com/maps?cid=4039129489714711726",
       "checked": "2026-12-08"
     }
@@ -69,26 +107,51 @@
     "lodging": "想拍清早街景可住九份，訂房前確認提行李是否要走石階；多站轉乘以瑞芳方便。",
     "fee": "老街公共巷道可直接走，餐飲、店家和收費展館各自計價。",
     "rating": {
-      "score": 4.2,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/109990",
+      "score": 4.3,
+      "source": "https://www.google.com/travel/hotels/entity/CgsIzpn955KgvI6NARAB?g2lb=2502548%2C2503771%2C2503781%2C4258168%2C4270442%2C4284970%2C4291517%2C4306835%2C4597339%2C4703207%2C4718358%2C4723331%2C4757164%2C4786958%2C4790928%2C4794648%2C4814050%2C4825641%2C4828448%2C4828756&gl=tw&hl=zh-Hant-TW&q=%E9%99%BD%E6%98%8E%E5%B1%B1%E6%B0%B4&rp=EOiCjPKN9KfoGxDogozyjfSn6Bs4AkAASAHAAQI&ssta=1&ts=CAEaBAoCGgAqBAoAGgA",
+      "sourceLabel": "Google 旅遊",
       "map": "https://www.google.com/maps?cid=6851525733968553938",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 109282
     }
   },
   "shengping-theater": {
     "precautions": "戲院在階梯與輕便路交會，排隊和看外觀時要留出斜坡轉角。",
-    "lodging": "住九份可將戲院排在夜宿後第一站；從瑞芳轉車者將末班回程留在行程上。"
+    "lodging": "住九份可將戲院排在夜宿後第一站；從瑞芳轉車者將末班回程留在行程上。",
+    "rating": {
+      "score": 4.4,
+      "source": "https://www.yozo-taiwan.net/%E6%98%87%E5%B9%B3%E6%88%B2%E9%99%A2",
+      "sourceLabel": "遊走台灣轉載",
+      "map": "https://www.google.com/maps?cid=15743361501857892978",
+      "checked": "2026-12-08",
+      "count": 901
+    }
   },
   "jiufen-gold-mine-museum": {
     "precautions": "館舍在石碑巷，導航到金光路會到另一座館。參觀前先以石碑巷門牌作確認。",
     "lodging": "要專看九份採礦和街屋，可住輕便路步行範圍；要去金瓜石就另排車程。",
-    "fee": "入館票務向九份金礦博物館查詢；金瓜石黃金博物館的票務各自計算。"
+    "fee": "入館票務向九份金礦博物館查詢；金瓜石黃金博物館的票務各自計算。",
+    "rating": {
+      "score": 4.3,
+      "source": "https://www.google.com.sg/maps/place/Jiufen%2BGoldore%2BMuseum/%4025.1079425%2C121.8401154%2C17z/data%3D%214m5%213m4%211s0x345d453d901a0177%3A0x9f4eb8247bd2ceb8%218m2%213d25.1079377%214d121.8423041?shorturl=1",
+      "sourceLabel": "Google Maps",
+      "map": "https://www.google.com/maps?cid=11479314967049719480",
+      "checked": "2026-12-08"
+    }
   },
   "houtong-cat-village": {
     "precautions": "住宅門前保持安靜，貓咪睡著時不要抱牠或以閃燈近拍。",
     "lodging": "可住瑞芳，上午到猴硐後再搭東部幹線或平溪線；想看九份夜景就將住宿安排在九份。",
     "fee": "公開巷道可直接散步，餐飲和各展館各自計價。",
-    "hours": "白天走公開巷道；貓公所和店家各有營運時間。"
+    "hours": "白天走公開巷道；貓公所和店家各有營運時間。",
+    "rating": {
+      "score": 4.3,
+      "source": "https://www.google.com/travel/hotels/entity/CgsIzpn955KgvI6NARAB?g2lb=2502548%2C2503771%2C2503781%2C4258168%2C4270442%2C4284970%2C4291517%2C4306835%2C4597339%2C4703207%2C4718358%2C4723331%2C4757164%2C4786958%2C4790928%2C4794648%2C4814050%2C4825641%2C4828448%2C4828756&gl=tw&hl=zh-Hant-TW&q=%E9%99%BD%E6%98%8E%E5%B1%B1%E6%B0%B4&rp=EOiCjPKN9KfoGxDogozyjfSn6Bs4AkAASAHAAQI&ssta=1&ts=CAEaBAoCGgAqBAoAGgA",
+      "sourceLabel": "Google 旅遊",
+      "map": "https://www.google.com/maps?cid=18115841041841590992",
+      "checked": "2026-12-08",
+      "count": 14690
+    }
   },
   "houtong-miners-museum": {
     "precautions": "午休前後確認館門；參觀原礦場事務所時沿開放展間，勿進未開放的工作空間。",
@@ -97,6 +160,7 @@
     "rating": {
       "score": 4.6,
       "source": "https://newtaipei.travel/zh-tw/attractions/detail/403575",
+      "sourceLabel": "新北市觀光旅遊網",
       "map": "https://www.google.com/maps?cid=15114346151107187083",
       "checked": "2026-12-08"
     }
@@ -106,9 +170,11 @@
     "lodging": "想分兩天走金瓜石與水湳洞，可住金瓜石或九份；用公車往返則先查末班。",
     "rating": {
       "score": 4.2,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/109620",
+      "source": "https://www.google.com/travel/hotels/entity/CgsIzpn955KgvI6NARAB?g2lb=2502548%2C2503771%2C2503781%2C4258168%2C4270442%2C4284970%2C4291517%2C4306835%2C4597339%2C4703207%2C4718358%2C4723331%2C4757164%2C4786958%2C4790928%2C4794648%2C4814050%2C4825641%2C4828448%2C4828756&gl=tw&hl=zh-Hant-TW&q=%E9%99%BD%E6%98%8E%E5%B1%B1%E6%B0%B4&rp=EOiCjPKN9KfoGxDogozyjfSn6Bs4AkAASAHAAQI&ssta=1&ts=CAEaBAoCGgAqBAoAGgA",
+      "sourceLabel": "Google 旅遊",
       "map": "https://www.google.com/maps?cid=17328111731671389653",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 19241
     }
   },
   "quanjitang-temple": {
@@ -121,10 +187,12 @@
     "lodging": "住金瓜石可從勸濟堂側早起步；住九份要加上兩地間的轉乘時間。",
     "fee": "由公開登山口走步道；黃金博物館展館與體驗的門票另外計算。",
     "rating": {
-      "score": 4.6,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/109986",
+      "score": 4.7,
+      "source": "https://www.google.com/travel/hotels/entity/CgsIzpn955KgvI6NARAB?g2lb=2502548%2C2503771%2C2503781%2C4258168%2C4270442%2C4284970%2C4291517%2C4306835%2C4597339%2C4703207%2C4718358%2C4723331%2C4757164%2C4786958%2C4790928%2C4794648%2C4814050%2C4825641%2C4828448%2C4828756&gl=tw&hl=zh-Hant-TW&q=%E9%99%BD%E6%98%8E%E5%B1%B1%E6%B0%B4&rp=EOiCjPKN9KfoGxDogozyjfSn6Bs4AkAASAHAAQI&ssta=1&ts=CAEaBAoCGgAqBAoAGgA",
+      "sourceLabel": "Google 旅遊",
       "map": "https://www.google.com/maps?cid=15248817487158769024",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 4194
     }
   },
   "baoshishan-trail": {
@@ -134,6 +202,7 @@
     "rating": {
       "score": 4.5,
       "source": "https://newtaipei.travel/zh-tw/attractions/detail/402695",
+      "sourceLabel": "新北市觀光旅遊網",
       "map": "https://www.google.com/maps?cid=17924201440793091998",
       "checked": "2026-12-08"
     }
@@ -143,10 +212,12 @@
     "lodging": "可住九份或金瓜石，把瀑布和水湳洞合排；早出發可減少趕車。",
     "fee": "公開觀瀑處可短停，交通與停車分開計算。",
     "rating": {
-      "score": 4.3,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110626",
+      "score": 4.4,
+      "source": "https://www.google.com/travel/hotels/entity/CgsIzpn955KgvI6NARAB?g2lb=2502548%2C2503771%2C2503781%2C4258168%2C4270442%2C4284970%2C4291517%2C4306835%2C4597339%2C4703207%2C4718358%2C4723331%2C4757164%2C4786958%2C4790928%2C4794648%2C4814050%2C4825641%2C4828448%2C4828756&gl=tw&hl=zh-Hant-TW&q=%E9%99%BD%E6%98%8E%E5%B1%B1%E6%B0%B4&rp=EOiCjPKN9KfoGxDogozyjfSn6Bs4AkAASAHAAQI&ssta=1&ts=CAEaBAoCGgAqBAoAGgA",
+      "sourceLabel": "Google 旅遊",
       "map": "https://www.google.com/maps?cid=15828364329466619888",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 13866
     }
   },
   "shuinandong-smelter-ruins": {
@@ -155,9 +226,11 @@
     "fee": "從水湳洞公共觀景位置遠望，廠房不開放入內。",
     "rating": {
       "score": 4.4,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110923",
+      "source": "https://www.google.com/travel/hotels/entity/CgsIzpn955KgvI6NARAB?g2lb=2502548%2C2503771%2C2503781%2C4258168%2C4270442%2C4284970%2C4291517%2C4306835%2C4597339%2C4703207%2C4718358%2C4723331%2C4757164%2C4786958%2C4790928%2C4794648%2C4814050%2C4825641%2C4828448%2C4828756&gl=tw&hl=zh-Hant-TW&q=%E9%99%BD%E6%98%8E%E5%B1%B1%E6%B0%B4&rp=EOiCjPKN9KfoGxDogozyjfSn6Bs4AkAASAHAAQI&ssta=1&ts=CAEaBAoCGgAqBAoAGgA",
+      "sourceLabel": "Google 旅遊",
       "map": "https://www.google.com/maps?cid=9193813264297970353",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 2134
     }
   },
   "shenao-fishing-harbor": {
@@ -168,13 +241,23 @@
     "rating": {
       "score": 4.2,
       "source": "https://newtaipei.travel/zh-tw/attractions/detail/110001",
-      "map": "https://www.google.com/maps?cid=0",
+      "sourceLabel": "新北市觀光旅遊網",
+      "map": "https://www.google.com/maps?cid=12601031159636703060",
       "checked": "2026-12-08"
     }
   },
   "shenao-rail-bike": {
     "precautions": "預約後照票面端點報到；單程到站還要另接交通。搭臺鐵的旅客給轉乘和步行留時間。",
-    "lodging": "住瑞芳適合與深澳漁港同排，住基隆則可接八斗子與濱海行程。"
+    "lodging": "住瑞芳適合與深澳漁港同排，住基隆則可接八斗子與濱海行程。",
+    "rating": {
+      "score": 4.2,
+      "source": "https://www.google.com/travel/hotels/entity/ChkI8PnMt47B4tR1Gg0vZy8xMWd3bDM3ajg4EAE?ap=ugEGcHJpY2Vz&g2lb=202157%2C2502548%2C4258168%2C4260007%2C4270442%2C4274032%2C4305595%2C4306835%2C4317915%2C4328159%2C4364504%2C4366684%2C4371335%2C4381263%2C4386665%2C4395590%2C4398672%2C4401005%2C4401769%2C4270859%2C4284970%2C4291517%2C4316256&gl=tw&hl=zh-TW&rp=ENH33Iel5Mr38QEQ0ffch6XkyvfxATgCQABIAQ&ts=CAEaBAoCGgAqBAoAGgA&un=1",
+      "sourceLabel": "Google 旅遊",
+      "map": "https://www.google.com/maps/search/?api=1&query=%E6%B7%B1%E6%BE%B3%E9%90%B5%E9%81%93%E8%87%AA%E8%A1%8C%E8%BB%8A+%E5%85%AB%E6%96%97%E5%AD%90%E7%AB%99+%E7%91%9E%E8%8A%B3%E5%8D%80+%E5%BB%BA%E5%9F%BA%E8%B7%AF%E4%BA%8C%E6%AE%B5121%E8%99%9F",
+      "checked": "2026-12-08",
+      "count": 4106,
+      "placeLabel": "八斗子站"
+    }
   },
   "bitou-cape-trail": {
     "precautions": "依路段公告選公開稜線，避開封閉的燈塔支線；海風強時改走低處。",
@@ -182,26 +265,52 @@
     "fee": "開放步道可步行，停車及其他設施各自計費。",
     "rating": {
       "score": 4.6,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/402713",
+      "source": "https://www.yozo-taiwan.net/%E9%BC%BB%E9%A0%AD%E8%A7%92%E6%AD%A5%E9%81%93",
+      "sourceLabel": "遊走台灣轉載",
       "map": "https://www.google.com/maps?cid=11737656840218166253",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 5652
     }
   },
   "shuangxi-old-street": {
     "precautions": "老店屋旁多為日常街道，拍照停在通行空間外側；市場與個別店家的營業時間分開看。",
     "lodging": "住雙溪可早上逛長安街再走貢寮，想銜接海景就以福隆為另一晚落腳點。",
-    "fee": "公共街道可直接散步，店家消費各自計價。"
+    "fee": "公共街道可直接散步，店家消費各自計價。",
+    "rating": {
+      "score": 4.1,
+      "source": "https://www.yozo-taiwan.net/%E9%9B%99%E6%BA%AA%E8%80%81%E8%A1%97",
+      "sourceLabel": "遊走台灣轉載",
+      "map": "https://www.google.com/maps?cid=5242105093425948463",
+      "checked": "2026-12-08",
+      "count": 1197
+    }
   },
   "hubaotan": {
     "precautions": "山區降雨時改排雙溪老街，溪谷只走開放陸上路徑，回程回到原車輛停靠點。",
     "lodging": "住雙溪市區較便於出發；就近找不到山區接駁時，留在市區安排步行景點。",
-    "fee": "沿公開陸上路徑短停，往返山區的交通另行安排。"
+    "fee": "沿公開陸上路徑短停，往返山區的交通另行安排。",
+    "rating": {
+      "score": 4.3,
+      "source": "https://www.yozo-taiwan.net/%E8%99%8E%E8%B1%B9%E6%BD%AD",
+      "sourceLabel": "遊走台灣轉載",
+      "map": "https://www.google.com/maps?cid=389913096182337415",
+      "checked": "2026-12-08",
+      "count": 240
+    }
   },
   "buyanting-pavilion": {
     "precautions": "102 市道路段彎多，先找合法停靠處；拍道路視角也留在亭旁。",
     "lodging": "住雙溪或瑞芳都能把亭子當轉場短停；山稜低雲時不必為它繞路。",
     "fee": "在亭旁公開空間觀景，沿途交通與停靠費用另計。",
-    "hours": "白天且山路通行時短停；有低雲或落石管制便改走其他路線。"
+    "hours": "白天且山路通行時短停；有低雲或落石管制便改走其他路線。",
+    "rating": {
+      "score": 4.6,
+      "source": "https://localtaiwan.net/business/bu-yan-ting-shuangxi-new-taipei",
+      "sourceLabel": "Local Taiwan 轉載",
+      "map": "https://www.google.com/maps?cid=5474379829553248243",
+      "checked": "2026-12-08",
+      "count": 10646
+    }
   },
   "gongliao-old-street": {
     "precautions": "進街區前先查貢寮站的回程班次，過橋用人行動線。",
@@ -209,9 +318,11 @@
     "fee": "公共街道可步行，店家消費各自計價。",
     "rating": {
       "score": 3.8,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/403565",
+      "source": "https://www.yozo-taiwan.net/%E8%B2%A2%E5%AF%AE%E8%80%81%E8%A1%97",
+      "sourceLabel": "遊走台灣轉載",
       "map": "https://www.google.com/maps?cid=15878505129267703879",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 470
     }
   },
   "fulong-beach": {
@@ -221,6 +332,7 @@
     "rating": {
       "score": 4.2,
       "source": "https://newtaipei.travel/zh-tw/attractions/detail/109679",
+      "sourceLabel": "新北市觀光旅遊網",
       "map": "https://www.google.com/maps?cid=16234811525495568572",
       "checked": "2026-12-08"
     }
@@ -232,6 +344,7 @@
     "rating": {
       "score": 4.5,
       "source": "https://newtaipei.travel/zh-tw/attractions/detail/110829",
+      "sourceLabel": "新北市觀光旅遊網",
       "map": "https://www.google.com/maps?cid=5383280566681987847",
       "checked": "2026-12-08"
     }
@@ -242,9 +355,11 @@
     "fee": "由園區開放入口安排參觀，交通和停車分開計算。",
     "rating": {
       "score": 4.5,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110112",
+      "source": "https://www.yozo-taiwan.net/%E4%B8%89%E8%B2%82%E8%A7%92%E7%87%88%E5%A1%94",
+      "sourceLabel": "遊走台灣轉載",
       "map": "https://www.google.com/maps?cid=17245168745174165273",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 13163
     }
   },
   "longdong-bay-trail": {
@@ -253,9 +368,11 @@
     "fee": "公開步道與收費的水域活動各自安排。",
     "rating": {
       "score": 4.6,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/403141",
+      "source": "https://www.yozo-taiwan.net/%E9%BE%8D%E6%B4%9E%E7%81%A3%E5%B2%AC%E6%AD%A5%E9%81%93",
+      "sourceLabel": "遊走台灣轉載",
       "map": "https://www.google.com/maps?cid=1307407606768231313",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 1695
     }
   },
   "maoao-fishing-village": {
@@ -270,9 +387,11 @@
     "fee": "公共街道可步行，店家或體驗各自計價。",
     "rating": {
       "score": 4.0,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/109630",
+      "source": "https://www.yozo-taiwan.net/%E7%9F%B3%E7%A2%87%E8%80%81%E8%A1%97",
+      "sourceLabel": "遊走台灣轉載",
       "map": "https://www.google.com/maps?cid=974149207520140481",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 9810
     }
   },
   "danlan-bridge": {
@@ -282,6 +401,7 @@
     "rating": {
       "score": 4.1,
       "source": "https://newtaipei.travel/zh-tw/attractions/detail/302763",
+      "sourceLabel": "新北市觀光旅遊網",
       "map": "https://www.google.com/maps?cid=17879405885462682448",
       "checked": "2026-12-08"
     }
@@ -300,10 +420,12 @@
     "photoCredit": "新北市觀光旅遊網",
     "photoCaption": "平溪線列車通過十分老街",
     "rating": {
-      "score": 4.2,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110037",
+      "score": 4.3,
+      "source": "https://www.google.com/travel/hotels/entity/CgsIzpn955KgvI6NARAB?g2lb=2502548%2C2503771%2C2503781%2C4258168%2C4270442%2C4284970%2C4291517%2C4306835%2C4597339%2C4703207%2C4718358%2C4723331%2C4757164%2C4786958%2C4790928%2C4794648%2C4814050%2C4825641%2C4828448%2C4828756&gl=tw&hl=zh-Hant-TW&q=%E9%99%BD%E6%98%8E%E5%B1%B1%E6%B0%B4&rp=EOiCjPKN9KfoGxDogozyjfSn6Bs4AkAASAHAAQI&ssta=1&ts=CAEaBAoCGgAqBAoAGgA",
+      "sourceLabel": "Google 旅遊",
       "map": "https://www.google.com/maps?cid=17788871358297568190",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 53021
     }
   },
   "shifen-sky-lantern": {
@@ -328,6 +450,7 @@
     "rating": {
       "score": 4.2,
       "source": "https://newtaipei.travel/zh-tw/attractions/detail/110699",
+      "sourceLabel": "新北市觀光旅遊網",
       "map": "https://www.google.com/maps?cid=8660212055159468226",
       "checked": "2026-12-08"
     }
@@ -340,7 +463,15 @@
     "image": "/images/nearby/jingan-bridge.webp",
     "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/110039",
     "photoCredit": "新北市觀光旅遊網",
-    "photoCaption": "靜安吊橋"
+    "photoCaption": "靜安吊橋",
+    "rating": {
+      "score": 4.2,
+      "source": "https://www.yozo-taiwan.net/%E9%9D%9C%E5%AE%89%E5%90%8A%E6%A9%8B",
+      "sourceLabel": "遊走台灣轉載",
+      "map": "https://www.google.com/maps?cid=719857331710722648",
+      "checked": "2026-12-08",
+      "count": 343
+    }
   },
   "yanjingdong-waterfall": {
     "precautions": "站在觀瀑吊橋看兩處岩凹，勿為取景往下切河床；雨後按開放步道走。",
@@ -350,7 +481,15 @@
     "image": "/images/nearby/yanjingdong-waterfall.webp",
     "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/109612",
     "photoCredit": "新北市觀光旅遊網",
-    "photoCaption": "眼鏡洞瀑布"
+    "photoCaption": "眼鏡洞瀑布",
+    "rating": {
+      "score": 4.2,
+      "source": "https://www.yozo-taiwan.net/%E7%9C%BC%E9%8F%A1%E6%B4%9E",
+      "sourceLabel": "遊走台灣轉載",
+      "map": "https://www.google.com/maps?cid=2353164125121553895",
+      "checked": "2026-12-08",
+      "count": 409
+    }
   },
   "siguantan-potholes": {
     "precautions": "從橋上辨認壺穴圓邊與主河道，勿下河床；水位高時改在橋上看河流地形。",
@@ -370,7 +509,15 @@
     "image": "/images/nearby/wanggu-waterfall.webp",
     "photoSource": "https://newtaipei.travel/zh-tw/attractions/detail/302751",
     "photoCredit": "新北市觀光旅遊網",
-    "photoCaption": "望古瀑布"
+    "photoCaption": "望古瀑布",
+    "rating": {
+      "score": 4.3,
+      "source": "https://www.yozo-taiwan.net/%E6%9C%9B%E5%8F%A4%E7%80%91%E5%B8%83",
+      "sourceLabel": "遊走台灣轉載",
+      "map": "https://www.google.com/maps?cid=11929748842694143713",
+      "checked": "2026-12-08",
+      "count": 1776
+    }
   },
   "lingjiao-waterfall": {
     "precautions": "在開放步道上看水幕與岩壁，不跳水或下潭；降雨時保留車站和聚落作替代。",
@@ -380,7 +527,15 @@
     "image": "/images/nearby/lingjiao-waterfall.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:2020_Lingjiao_Waterfall.jpg",
     "photoCredit": "Taiwankengo／Wikimedia Commons",
-    "photoCaption": "嶺腳瀑布"
+    "photoCaption": "嶺腳瀑布",
+    "rating": {
+      "score": 4.1,
+      "source": "https://localtaiwan.net/business/ling-jiao-pu-bu-pingxi-new-taipei",
+      "sourceLabel": "Local Taiwan 轉載",
+      "map": "https://www.google.com/maps?cid=17138329413300107912",
+      "checked": "2026-12-08",
+      "count": 2139
+    }
   },
   "pingxi-old-street": {
     "precautions": "由車站走下街道時留意坡度，回程給上坡與進站多留幾分鐘。",
@@ -392,9 +547,11 @@
     "photoCaption": "平溪老街",
     "rating": {
       "score": 4.1,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110030",
+      "source": "https://www.yozo-taiwan.net/%E5%B9%B3%E6%BA%AA%E8%80%81%E8%A1%97",
+      "sourceLabel": "遊走台灣轉載",
       "map": "https://www.google.com/maps?cid=8264331728698972676",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 16994
     }
   },
   "jingtong-old-street": {
@@ -407,9 +564,11 @@
     "photoCaption": "菁桐老街",
     "rating": {
       "score": 4.2,
-      "source": "https://newtaipei.travel/zh-tw/attractions/detail/110043",
+      "source": "https://www.yozo-taiwan.net/%E8%8F%81%E6%A1%90%E8%80%81%E8%A1%97",
+      "sourceLabel": "遊走台灣轉載",
       "map": "https://www.google.com/maps?cid=17117438130289896270",
-      "checked": "2026-12-08"
+      "checked": "2026-12-08",
+      "count": 2399
     }
   }
 }
