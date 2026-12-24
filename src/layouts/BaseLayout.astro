@@ -23,6 +23,9 @@ const absoluteImage = Astro.site ? new URL(image, Astro.site).href : undefined;
 <!doctype html>
 <html lang="zh-Hant-TW">
   <head>
+    <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+    <template data-adsense-disabled><script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634" crossorigin="anonymous"></script></template>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0d2b26" />
@@ -90,7 +93,7 @@ const absoluteImage = Astro.site ? new URL(image, Astro.site).href : undefined;
         <div class="grid gap-10 lg:grid-cols-[1.15fr_.85fr]">
           <div>
             <img src="/icons/logo.svg" alt={SITE_NAME} width="184" height="52" class="mb-5 h-12 w-auto rounded-xl bg-white px-2" />
-            <p class="max-w-2xl text-sm leading-7 text-white/72">本網站為一個獨立的非營利遊客資訊指南項目，與任何政府機構或官方組織均無隸屬關係。</p>
+            <p class="max-w-2xl text-sm leading-7 text-white/72">本網站為一個獨立的遊客資訊指南項目，與任何政府機構或官方組織均無隸屬關係。</p>
             <p class="mt-3 max-w-2xl text-sm leading-7 text-white/72">開放與費用以新北旅客景點頁及當期公告為依據；地圖快照、建議行程與歷史照片各有適用範圍。</p>
             <p class="mt-3 max-w-2xl text-sm leading-7 text-white/72">圖片產權：本網站所展示的所有圖片產權及版權均歸原攝影者所有；使用時依各圖片原始授權條款標示。</p>
           </div>
