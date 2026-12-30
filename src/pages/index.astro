@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import WeatherSection from '../components/WeatherSection.astro';
 import HistorySection from '../components/HistorySection.astro';
 import StoriesSection from '../components/StoriesSection.astro';
 import FacilitiesSection from '../components/FacilitiesSection.astro';
@@ -32,7 +31,12 @@ const faqSchema={'@context':'https://schema.org','@type':'FAQPage',mainEntity:fa
 <HistorySection/><StoriesSection/>
 <section id="visit" class="section bg-[#0d2b26] text-white"><div class="container"><p class="section-kicker !text-[#9dd8c8]">參觀資訊</p><h2 class="section-title">季節時間、最後入園與費用</h2><div class="mt-8 grid gap-5 lg:grid-cols-3"><article class="rounded-3xl border border-white/20 p-7"><h3 class="text-xl font-bold">新北旅客的季節時段</h3><p class="mt-4">6–9月：09:00–18:00<br/>最後入園17:30</p><p class="mt-4">10–5月：09:00–17:00<br/>最後入園16:30</p><p class="mt-4 text-sm">2026年10月23日查閱；來源頁內容更新日為2024年12月5日。年度調整、維修或天候管制以當期公告為準。</p></article><article class="rounded-3xl border border-white/20 p-7"><h3 class="text-xl font-bold">地圖快照怎麼看？</h3><p class="mt-4">同日 Google Maps 顯示七天09:00–16:30，與官方非夏季閉園17:00不同，而16:30與官方最後入園相同。請向園區確認，不用16:30推定全年閉園時間，也不要以地圖時段取代現場公告。</p><a class="mt-4 inline-block underline" href={maps}>查看地點</a></article><article class="rounded-3xl border border-white/20 p-7"><h3 class="text-xl font-bold">免費的是公園入園</h3><p class="mt-4">官方列示公園門票免費。交通、停車、餐飲、旅行社套遊或天燈體驗各自計費；先看清產品包含項目。本站不售票、訂位或代辦行程。</p><a class="mt-4 inline-block underline" href={official}>官方景點資訊</a></article></div></div></section>
 <section id="transport" class="section"><div class="container"><p class="section-kicker">抵達與回程</p><h2 class="section-title">把轉乘、步行與回程分開安排</h2><div class="mt-8 grid gap-5 md:grid-cols-2"><article class="card p-7"><h3 class="text-xl font-bold">鐵路與公車</h3><p class="mt-4">可查詢平溪線十分站及前後轉乘，再依現場指標往瀑布公園；班次、接駁與步行時間隨當日狀況改變。公車旅客查目的站是否為十分遊客中心，不要只看「十分」兩字。</p><p class="mt-4"><a class="underline" href="https://www.railway.gov.tw/">臺鐵時刻及公告</a> · <a class="underline" href="https://www.taiwantrip.com.tw/">台灣好行路線</a></p></article><article class="card p-7"><h3 class="text-xl font-bold">自駕、停車與步道</h3><p class="mt-4">官方景點頁列有停車場、遊客中心與公廁，但未保證即時車位或各平台都無階梯。依現場導引停車，確認費率及步行入口；帶輪椅、嬰兒車或同行長輩時，先詢問當日可通行動線及所需協助。</p></article></div></div></section>
-<WeatherSection server:defer><section id="weather" slot="fallback" class="section bg-[#0d2b26] text-white"><div class="container"><h2 class="section-title">天氣參考</h2><p>正在讀取山區預報；如未顯示，請查看<a class="underline" href="https://www.cwa.gov.tw/">中央氣象署</a>，勿以此判定園區開放。</p></div></section></WeatherSection>
+<section id="weather" class="section bg-[#0d2b26] text-white">
+  <div class="container">
+    <h2 class="section-title">天氣參考</h2>
+    <p class="max-w-3xl text-white/85">出發前到<a class="font-semibold underline" href="https://www.cwa.gov.tw/">中央氣象署</a>查新北市平溪區的鄉鎮預報與警特報。園區開放及步道管制請查<a class="font-semibold underline" href="https://newtaipei.travel/zh-tw/Attractions/Detail/109612">新北旅客</a>與現場公告。</p>
+  </div>
+</section>
 <SeasonalStrategy/><Itineraries/><FacilitiesSection/><VisitorResponsibility/>
 <section id="nearby" class="section"><div class="container"><h2 class="section-title">老街、車站與瀑布分段走</h2><p class="section-copy">十分老街、車站與瀑布可作為同一趟行程的不同停留點。是否再延伸平溪線其他站，取決於當日班次、體力與回程安排。天燈體驗另有安全規則與指定區域；瀑布公園不是放天燈的通用許可區，營運鐵道也不能作為自由步行路線。</p><nav class="mt-4 flex flex-wrap gap-x-5 gap-y-3" aria-label="周邊遊覽">
   <a class="font-semibold underline underline-offset-4" href="/nearby/jingtong-station/">平溪線 · 菁桐車站</a>

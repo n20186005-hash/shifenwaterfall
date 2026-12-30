@@ -8,4 +8,23 @@ if (!guide) {
   throw new Error('Missing guide: itineraries/shifen-and-jiufen');
 }
 ---
-<GuidePage guide={guide} />
+<GuidePage guide={guide}>
+  <section slot="after-summary" class="section bg-[#f7fbf9]" aria-labelledby="guided-tour-heading">
+    <div class="container">
+      <div class="card max-w-3xl p-5 sm:p-8">
+        <h2 id="guided-tour-heading" class="text-2xl font-bold text-[#0d2b26]">想省轉乘？從西門町出發的一日遊</h2>
+        <p class="mt-3 leading-7">Viator 上的付費巴士團約 9 小時，停靠野柳、九份老街、十分瀑布與十分老街。野柳門票及天燈體驗需另外付費，出發時間與費用請在預訂前向平台確認。</p>
+        <p class="mt-3 leading-7">十分瀑布公園免費入園。想自助走訪，可先查<a href="/transport/taipei-to-shifen/" class="font-semibold underline">台北到十分的交通</a>，再接下方的瑞芳轉乘路線。</p>
+        <a
+          href="https://www.viator.com/tours/Taipei/Yehliu-and-Jiufen-and-Shifen-Day-Tour-Departure-from-Ximending/d5262-174468P7?pid=P00339361&amp;mcid=42383&amp;medium=link&amp;campaign=shifenwaterfall-com"
+          rel="sponsored noopener"
+          aria-describedby="guided-tour-disclosure"
+          class="mt-5 flex min-h-16 w-full items-center justify-center rounded-xl bg-[#0d2b26] px-4 py-3 text-center text-lg font-bold leading-snug text-white hover:bg-[#1c6657] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0d2b26]"
+        >
+          在 Viator 查看一日遊價格與日期
+        </a>
+        <p id="guided-tour-disclosure" class="mt-3 text-sm leading-6 text-[#4a5f59]">若透過此連結預訂，本站可能獲得佣金。點擊後會前往 Viator，平台可能使用 Cookie 與聯盟參數記錄來源。<a href="https://www.viator.com/support/privacyPolicy" class="font-semibold underline">Viator 隱私與 Cookie 政策</a></p>
+      </div>
+    </div>
+  </section>
+</GuidePage>

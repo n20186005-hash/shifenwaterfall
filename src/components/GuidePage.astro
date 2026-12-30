@@ -111,6 +111,8 @@ const faqSchema = faqs.length
     </div>
   </section>
 
+  <slot name="after-summary" />
+
   {place && <PlaceVisit place={place} />}
 
   {!guide.place && <section class="border-b bg-white">
